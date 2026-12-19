@@ -1,0 +1,4 @@
+dentées commandant la rotation des axes des chiffreurs. Dans la solution précédente, ce nombre de dents variait d'une tranche à l'autre du cylindre constituant le corps du pignon. Pour pouvoir réduire ce cylindre à une seule tranche assez mince, il faut avoir le moyen de faire saillir sur la périphérie de celle-ci un nombre variable de dents.
+Fig. 14.
+L'idée d'une telle solution, qui s'était offerte dès 1709 à Poleni, semble avoir été effectivement appliquée pour la première fois, en 1841, par le D^r Roth dans sa machine circulaire (fig. 14), où il l'a ingénieusement réalisée de la
+NOTES Il existe deux exemplaires de cette machine au Conservatoire des Arts et Métiers.

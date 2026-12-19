@@ -1,0 +1,12 @@
+tique de France, consistant à illustrer certains faits du domaine de l'analyse, pour lesquels une figuration géométrique ne suffirait pas, au moyen de modèles cinématiques.
+La recherche des racines imaginaires d'une équation algébrique à coefficients imaginaires revenant, comme on vient de le voir, à la résolution d'un système de deux équations à deux inconnues (ρ et ω), on conçoit qu'une extension naturelle des principes qui viennent d'être esquissés conduise au moyen de résoudre mécaniquement des systèmes d'équations à un nombre quelconque d'inconnues. On conçoit aussi que l'emploi de fusées analogues à celles qui ont permis à M. Torres de représenter mécaniquement les logarithmes d'addition rende possible, moyennant l'adoption d'autres profils donnés à ces fusées, la représentation mécanique de toute autre espèce de fonction, et, par suite, la résolution d'équations non plus seulement algébriques, mais transcendantes, comme, par exemple, l'équation de Kepler. Nous nous bornerons à ces quelques indications pour faire entrevoir toute la fécondité des principes dus, en ce domaine, à la prodigieuse imagination de M. Torres.
+A ces machines algébriques peuvent être rattachés divers appareils qui ont pour objet la résolution de certaines équations par application de principes empruntés non seulement à la mécanique mais aussi à la physique.
+Certains de ces appareils sont fondés sur la recherche de certains équilibres statiques [Bérard (1810), Lalanne (1840), Exner (1881), Boys (1886), Massau (1887), Grant (1897)] ; hydrostatiques [Veltmann (1884),
+NOTES Bull. de la Soc. math. de France, t. XXIX, 1901, p. 167.
+Opuscules mathématiques, 1810.
+C. R., 2^e sem. 1840, p. 959.
+6, p. 434.
+Philos. Magaz., 5^e série, t. XXI, 1886, p. 241 (6, p. 435).
+Note sur les intégraphes, Gand, 1887, p. 30.
+Revue technique, 10 avril 1897, p. 161. La machine Grant a été perfectionnée par M. Skutsch (6, p. 435).
+Zeitschr. Instrumentenkunde, t. IV, 1884, p. 338. — 13, p. 155.

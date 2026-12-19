@@ -49,3 +49,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## Collation
 - Voir `collation/REGISTRE.md` et `scripts/collation.py`. Essai du 19 décembre 2026 : 6 pages denses, 0 faute de transcription.
+
+## v0.16.0
+- Toute règle visuelle va dans `sources/charte.css`. Ne pas colorer les liens ; couleur réservée à l éditeur.

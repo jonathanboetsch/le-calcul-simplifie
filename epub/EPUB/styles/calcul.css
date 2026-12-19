@@ -78,18 +78,3 @@ aside.fiche ul { margin:.5em 0; padding-left:1.2em; }
 .resultat { text-indent:0; margin:.6em 0 0; font-size:.88em; } #fig-atelier-neper img { width:60%; }
 .notices p { text-indent:0; margin:.8em 0; }
 #fig-68 img { width:80%; } #fig-69 img { width:65%; }
-
-/* v0.15 : tout ce qui vient de l'éditeur numérique a la même couleur, une police sans empattement et une étiquette */
-.ajout { font-family:sans-serif; border-left:.25em solid #1d7889; padding-left:.8em; }
-.ajout h1, .ajout h2, .ajout h3, .ajout dt { color:#1d7889; }
-.bandeau-ed { font-family:sans-serif; color:#1d7889; border:1px solid #1d7889; text-indent:0; text-align:center; font-size:.8em; line-height:1.4; padding:.4em .6em; margin:0 0 1.4em; }
-aside.fiche { font-family:sans-serif; border-color:#1d7889; }
-aside.fiche .fiche-label, aside.fiche .fiche-titre { color:#1d7889; }
-.renvoi-ed, .renvois, .ed-num { font-family:sans-serif; color:#1d7889; }
-.ed-num { font-size:.8em; }
-.seuil { text-align:center; margin-top:12%; }
-.seuil p { text-indent:0; margin:.8em 0; }
-.seuil .fin-livre { font-variant:small-caps; }
-.seuil .ornement { margin:1.6em 0; }
-.seuil h1 { font-family:sans-serif; color:#1d7889; border-top:.2em solid #1d7889; border-bottom:.2em solid #1d7889; padding:.8em 0; margin:1.2em 0; }
-.seuil .ajout { text-align:left; }

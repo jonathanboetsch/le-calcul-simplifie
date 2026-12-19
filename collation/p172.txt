@@ -1,0 +1,13 @@
+Les règles à calcul peuvent d'ailleurs être munies d'échelles supplémentaires intéressant plus particulièrement telle ou telle application.
+La plupart de celles qui sont entrées dans la pratique courante possèdent (en général, au revers de la réglette) des échelles trigonométriques (logarithmes des sinus et tangentes), fort utiles, notamment pour les calculs relatifs aux levers topographiques.
+D'autres ont reçu des échelles logarithmo-logarithmiques (logarithmes des logarithmes) en vue d'opérer des élévations à des puissances ou des extractions de racines d'indice quelconque. On peut, à cet égard, citer les règles de Roget (1815), de Burdon (1864), de Blanc, de Schweth (1901).
+Le professeur Fürle a construit une règle qui, grâce à l'adjonction à l'échelle ordinaire d'échelles ayant des modules doubles, triples, et d'une échelle logarithmo-logarithmique, permet de résoudre des équations des 4^e et 5^e degrés, des équations trinomes quelconques et même certaines équations transcendantes.
+En vue d'effectuer diverses opérations transcendantes, la règle à calcul a été parfois pourvue de certains dispositifs propres à établir des rapports déterminés entre les glissements
+NOTES Bour a fait voir que l'existence sur un bord de la règle d'une échelle logarithmique double de celle de l'autre bord (c'est-à-dire sur laquelle les intervalles entre les traits sont doublés) se prêtait aisément, par retournement bout pour bout de la réglette, à la résolution des équations du troisième degré ramenées à la forme trinome.
+Lond. Trans., 1815, p. 9 (6, p. 426, note 756).
+C. R., 1^er sem. 1864, p. 573.
+14, p. 225. — 13, p. 145.
+Zeitschr. Ver. deutscher Ing., 1901, p. 567, 720 (6, p. 427, note 760).
+Zur Theorie der Rechenschieber (Wissenschaftliche Beilage zum Jahresbericht der Neunten Realschule zu Berlin) ; 1899.
+SUITE A. Vincent (1905) ; P. Rozé (1907) ; nous-même (1910 ; 2^e éd., 1921) ; J. Bournisien (1917) ; J. Dap (1923) ; J. Lemoine (1925).
+SUITE J.-F. Artur a, en outre, imaginé, pour accroître la précision des lectures faites sur les règles logarithmiques, un vernier spécial qui est d'ailleurs resté à l'état de simple curiosité théorique (B. S. E., 1851, p. 675).

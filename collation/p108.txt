@@ -1,0 +1,12 @@
+la suite continue des valeurs d'une fonction d'une variable f(x) (les valeurs de x étant prises pour abscisses) par les grandeurs des ordonnées y correspondantes d'une courbe représentative qui constitue, dès lors, l'équivalent d'une table à simple entrée, et, qui plus est, entièrement interpolée.
+C'est naturellement lorsque f(x) est un polynome à exposants entiers tel que
+a_0 + a_1x + a_2x^2 + ... + a_nx^n,
+que la construction s'effectue le plus aisément. Dès 1761, J.-A. von Segner faisait connaître une telle construction, retrouvée depuis lors par Bellavitis, mais il en a encore été proposé d'autres, et notamment par Farid Boulad Bey, qui y a fait concourir ingénieusement certain principe de nomographie.
+Exceptionnellement, on peut avoir à construire ce que le professeur R. Mehmke a appelé l'image logarithmique d'un polynome dont les abscisses et ordonnées sont proportionnelles, respectivement non plus aux valeurs de la variable et du polynome, mais à leurs logarithmes.
+En vue de faciliter la construction en ce cas, M. Brauer a imaginé un compas spécial à trois branches dont les écartements sont liés mutuellement de façon à réaliser le mode de correspondance résultant de la définition des logarithmes d'addition de Leonelli et Gauss.
+Statique graphique.
+La méthode graphique s'est particulièrement bien prêtée à l'exécution des calculs que comportent les problèmes de la statique plane. Ici les grandeurs soumises au calcul sont directement données sous forme de segments de droite,
+NOTES 5, n^os 19 et 20.
+25, p. 204.
+5, n^o 75.
+5, n^o 22.

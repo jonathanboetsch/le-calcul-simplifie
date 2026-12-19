@@ -22,11 +22,13 @@ def mots(s):
     return s.split()
 T=0
 for f in sorted(glob.glob(R+'/collation/p*.txt')):
-    p=int(re.search(r'p(\d+)',os.path.basename(f))[1]); a=mots(open(f).read().replace('NOTES',' ')); b=mots(plat(B[p][0]+' '+B[p][1]))
+    p=int(re.search(r'p(\d+)',os.path.basename(f))[1]); t=open(f).read(); S=re.findall(r'^SUITE (.*)$',t,re.M); a=mots(re.sub(r'^SUITE .*$','',t,flags=re.M).replace('NOTES',' ')); b=mots(plat(B[p][0]+' '+B[p][1]))
     # les mots formés de symboles collés ou séparés sont comparés sans espaces
     sm=difflib.SequenceMatcher(None,a,b,False); E=[]
     for o,i,j,k,l in sm.get_opcodes():
         if o!='equal' and ''.join(a[i:j])!=''.join(b[k:l]): E.append((' '.join(a[max(0,i-3):i]),' '.join(a[i:j]),' '.join(b[k:l]),' '.join(a[j:j+3])))
+    for x in S:  # fin d'une note commencée page précédente
+        if ''.join(mots(x)) not in ''.join(mots(plat(B[p-1][1]))): E.append(('note continuée',x,'introuvable telle quelle',''))
     print(f'== PDF {p} : {len(a)} éléments, {len(E)} écarts'); T+=len(E)
     for e in E: print('   …%s [image: %s | EPUB: %s] %s…'%e)
 print('total',T)

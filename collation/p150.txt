@@ -1,0 +1,11 @@
+trie interviennent souvent de façon assez imprévue pour lui donner une forme généralement bien plus simple que celle du tracé qui s'applique au nomogramme à droites concourantes corrélatif. Sans insister ici sur ce sujet traité en détail dans nos ouvrages de fond, nous signalerons deux points sur lesquels la géométrie fournit des résultats spécialement intéressants : en premier lieu, nous avons fait voir comment la transformation homographique la plus générale (dont, jusqu'alors, l'intérêt avait été regardé comme purement théorique) permet de donner a priori à un tel nomogramme la disposition pratiquement la plus commode ; en second lieu, nous avons mis en évidence l'importance du rôle joué par ce que nous avons appelé les valeurs critiques des variables entrant dans l'équation donnée, en vue de la construction projective des échelles du nomogramme correspondant. Sur ce dernier point, M. F. Boulad a fait connaître d'intéressantes généralisations de notre méthode.
+Sur un nomogramme à points alignés, les trois échelles peuvent être curvilignes ; le type ainsi constitué (fig. 47) est corrélatif de celui à trois systèmes de droites concourantes résultant de l'anamorphose rectiligne la plus générale envisagée par Massau.
+Quelle que soit, d'ailleurs, la nature des échelles, la liaison graphique se réduit, dans tous les cas, aux trois contacts simultanés de l'index rectiligne mobile sur le plan qui
+NOTES Remarque formulée par J. Tannery dans le Bull. des Sc. math. (1899, p. 175).
+3, Chap. IV ; 5, Chap. IV.
+3, n^os 63 et 86 ; 5, n^o 62.
+3, n^os 74 à 76 ; 5, n^os 68 à 70 ; 10, n^o 15.
+3, Annexe III.
+Le criterium analytique propre à faire reconnaître qu'une équation donnée est susceptible d'être amenée à la forme canonique que requiert ce mode de représentation a été déterminé par M. R. N. Gronwall (Journ. de Math. pures et appl., 6^e série, t. VIII, 1912, p. 59).
+C'est par cette voie que nous avons été amené pour notre part à la notion de cette anamorphose générale avant d'avoir la moindre connaissance des travaux de Massau.
+Trait fin tracé sur un transparent au fil tendu.

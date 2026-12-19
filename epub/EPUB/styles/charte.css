@@ -1,0 +1,50 @@
+/* Charte visuelle commune à toutes les pages (chargée en dernier).
+   Principes : 1. le texte de 1928 ne reçoit aucune couleur ; les liens prennent la couleur du texte,
+   donc restent lisibles en mode jour comme en mode nuit. 2. Une seule couleur, le rouge brique des
+   rubriques, signale l'éditeur numérique ; même contraste sur blanc (4,5) et sur noir (4,6).
+   3. Aucune police imposée. */
+p { text-indent:1.3em; }
+a, a[href] { color:inherit; text-decoration:none; }
+h1 { font-size:1.45em; font-weight:bold; margin:1em 0 1.1em; }
+h2 { font-size:1.2em; font-weight:normal; font-variant:small-caps; margin:1.7em 0 .8em; }
+h1 + p, h2 + p, h3 + p, h4 + p, figure + p, table + p, .suite { text-indent:0; }
+figcaption { font-style:normal; font-size:.88em; line-height:1.4; }
+
+/* appels de note : petits, en exposant, jamais soulignés */
+a.appel { font-size:1em; vertical-align:baseline; line-height:inherit; font-weight:normal; }
+a.appel sup { font-size:.68em; line-height:0; vertical-align:super; font-weight:normal; }
+.notes { font-size:.9em; border-top:1px solid #808080; }
+.notes h3 { font-size:1em; }
+aside[role="doc-footnote"], aside.footnote { margin:0 0 .5em; }
+
+/* numéro de page du PDF, en marge : gris, pour ne pas le prendre pour un exposant */
+.folio, .folio.marge-pdf, section > .folio.marge-pdf { color:#808080; }
+
+/* --- éditeur numérique --- */
+.ajout { border:0; padding:0; }
+.bandeau-ed { color:#b85c43; border:0; border-bottom:1px solid #b85c43; text-align:left; text-indent:0;
+  font-size:.8em; line-height:1.4; padding:0 0 .45em; margin:0 0 1.6em; }
+.ajout h1 { color:#b85c43; text-align:left; font-size:1.4em; line-height:1.25; margin:0 0 1em; }
+.ajout h2 { text-align:left; font-variant:normal; font-weight:bold; font-size:1.1em; margin:1.7em 0 .5em; }
+.ajout h3, .ajout dt { text-align:left; }
+.ajout h3 { font-size:1em; font-style:italic; margin:1.3em 0 .4em; }
+.ajout ul, .ajout ol { padding-left:1.1em; } .ajout li, .ajout dd { text-align:left; }
+.ajout li { margin:.3em 0; }
+.ajout ul ul { list-style-type:none; padding-left:0; }
+.notices p { text-align:left; }
+p a.lien[href], li p a.lien[href] { text-decoration:underline; }
+.src sup { color:#b85c43; font-size:.68em; line-height:0; }
+.ed-num, .renvois, .renvoi-ed { color:#b85c43; font-size:.82em; }
+.renvois { text-align:left; }
+.renvoi-ed { margin:-.4em 0 1.3em; }
+.editeur pre { border-left:1px solid #b85c43; }
+
+/* fiches et notes critiques : deux filets fins, sans cadre */
+aside.fiche { border:0; border-top:1px solid #b85c43; border-bottom:1px solid #b85c43; padding:.7em 0 .8em; margin:1.6em 0; font-size:.94em; }
+aside.fiche .fiche-label { color:#b85c43; font-size:.85em; font-variant:normal; margin:0 0 .3em; }
+aside.fiche .fiche-titre { font-size:1.05em; margin:0 0 .5em; }
+
+/* page de séparation */
+.seuil { text-align:center; margin-top:2em; }
+.seuil h1 { color:#b85c43; border-top:1px solid #b85c43; border-bottom:1px solid #b85c43; font-size:1.4em; padding:.9em 0; margin:1.3em 0; }
+.seuil .ajout { text-align:left; margin-top:1.6em; }
