@@ -1,0 +1,54 @@
+/* Aucune police, aucune couleur imposée. */
+body { margin: 0 5%; line-height: 1.5; }
+p { margin: 0; text-indent: 1.3em; widows: 2; orphans: 2; }
+h1, h2, h3, h4 { text-align: center; text-indent: 0; line-height: 1.25; font-weight: normal;
+  page-break-after: avoid; break-after: avoid; -webkit-hyphens: none; hyphens: none; }
+h1 { font-size: 1.5em; font-weight: bold; margin: 2em 0 1.2em; }
+h2 { font-size: 1.25em; font-variant: small-caps; margin: 2em 0 1em; }
+h3, h4 { font-size: 1.05em; font-style: italic; margin: 1.6em 0 .8em; }
+.suite, .formule, .ouverture { text-indent: 0; }
+.formule { text-align: center; margin: .9em 0; }
+.enonce { margin: .9em 0; }
+figure { margin: 1.2em 0; text-align: center; page-break-inside: avoid; break-inside: avoid; }
+figure img { max-width: 100%; height: auto; }
+#fig14 img, #fig24 img, #fig26 img, #fig27 img { width: 85%; }
+#fig28 img { width: 80%; }
+#fig15 img, #fig16 img, #fig29 img { width: 65%; }
+figcaption { text-align: center; font-size: .9em; margin-top: .4em; }
+sup, sub { font-size: .7em; line-height: 0; }
+b { font-weight: bold; }
+.pc { font-variant: small-caps; }
+a { text-decoration: none; }
+.notes { margin-top: 2.5em; border-top: 1px solid; padding-top: 1em; font-size: .9em; }
+.notes aside { margin: 0 0 .6em; }
+.notes p { text-indent: 0; }
+.citation { margin: .9em 0 .9em 1.3em; }
+#fig31 img { width: 85%; } #fig33 img { width: 60%; }
+/* folios du livre imprimé */
+.folio { font-size: .7em; font-style: normal; font-weight: normal; font-variant: normal; }
+section > .folio { display: block; text-align: right; }
+#fig38 img, #fig39 img, #fig47 img { width: 70%; } #fig40 img, #fig41 img { width: 80%; }
+#fig52 img, #fig59 img { width: 85%; } #fig53 img, #fig60 img { width: 70%; } #fig54 img { width: 35%; }
+
+/* Fiches modernes : aucune police ni teinte imposée. */
+aside.fiche { box-sizing:border-box; border:1px solid; border-left:.22em solid; margin:1.35em 0; padding:.75em .85em; font-size:.94em; line-height:1.45; overflow-wrap:break-word; }
+aside.fiche p { text-indent:0; margin:.5em 0; }
+aside.fiche .fiche-label { font-size:.76em; font-variant:small-caps; margin:0 0 .35em; }
+aside.fiche .fiche-titre { font-size:1.08em; margin:0 0 .65em; break-after:avoid; page-break-after:avoid; }
+aside.fiche table { margin:.6em auto; border-collapse:collapse; max-width:100%; font-size:.9em; }
+aside.fiche th, aside.fiche td { border-bottom:1px solid; text-align:right; padding:.24em .35em; }
+aside.fiche .formule { text-align:center; }
+.folio { white-space:nowrap; }
+
+/* Repère de la page physique du fac-similé : nombre PDF uniquement. */
+.folio.marge-pdf, section > .folio.marge-pdf {
+  display:inline-block; float:right; clear:right; position:relative;
+  margin: .15em -1.35em .1em .15em; padding:0;
+  white-space:nowrap; text-indent:0; text-align:center;
+  font-size:.65em; line-height:1.2; font-style:normal; font-weight:normal;
+  transform:rotate(90deg); transform-origin:center;
+  -webkit-transform:rotate(90deg);
+}
+.index-editorial li {margin:.3em 0; break-inside:avoid;}
+.index-editorial a {text-decoration:underline;}
+.index-editorial ol, .index-editorial ul {padding-left:1.2em;}
