@@ -1,6 +1,6 @@
 # exécuté par construire.py : titre, css, images, navigation, manifeste
 import cv2,glob
-VER='0.14.1'
+VER='0.15.0'
 maj('title_page',lambda s:re.sub(r'<h1 class="title">.*?</div>','''<h1 class="title">Le Calcul simplifié<br/>par les procédés mécaniques et graphiques</h1>
   <p class="subtitle">Esquisse générale comprenant :</p><p class="subtitle">Calcul mécanique. — Calcul graphique.<br/>Calcul graphomécanique.<br/>Calcul nomographique. — Calcul nomomécanique.</p>
   <p class="subtitle">par</p><p class="author"><strong>Maurice d’Ocagne</strong></p><p class="subtitle">Membre de l’Institut<br/>Professeur à l’École Polytechnique</p>
@@ -127,6 +127,7 @@ assert o.count('idref="glossaire"')==1
 o=re.sub(r'(dcterms:modified">)[^<]+',r'\g<1>'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),o)
 o=o.replace('</metadata>',f'<opf:meta property="schema:version">{VER}</opf:meta></metadata>')
 open(E+'/content.opf','w').write(o)
+exec(open(R+'/scripts/separation.py').read())
 # zip : mimetype en premier, non compressé
 import zipfile
 S=f'{R}/Calcul_simplifie_1928_v{VER}.epub'

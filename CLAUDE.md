@@ -40,3 +40,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## v0.14.1
 - Dans `notices.txt`, le dernier champ accepte aussi une adresse complète (http…). Points ouverts : voir le rapport v0.14.1.
+
+## v0.15.0
+- `scripts/separation.py` (appelé par paquet.py) sépare les ajouts : classe `ajout`, bandeau, `ed-num`, page `complements`. Toute nouvelle page ajoutée doit entrer dans la liste `AJ` et dans `TIT`.

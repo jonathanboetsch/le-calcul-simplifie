@@ -1,0 +1,69 @@
+# exécuté par paquet.py juste avant le zip : sépare le livre de 1928 des ajouts de l'éditeur numérique
+COUL='#1d7889'
+AJ=['postface','abaques-recalcules','ateliers','notices','glossaire','concordance-index','table-fiches','table-illustrations','index-machines','parcours-thematiques','chronologie','ch005']
+BAND=f'<p class="bandeau-ed">Complément de l’éditeur numérique, 2026 · absent du livre de 1928</p>'
+open(E+'/styles/calcul.css','a').write(f'''
+/* v0.15 : tout ce qui vient de l'éditeur numérique a la même couleur, une police sans empattement et une étiquette */
+.ajout {{ font-family:sans-serif; border-left:.25em solid {COUL}; padding-left:.8em; }}
+.ajout h1, .ajout h2, .ajout h3, .ajout dt {{ color:{COUL}; }}
+.bandeau-ed {{ font-family:sans-serif; color:{COUL}; border:1px solid {COUL}; text-indent:0; text-align:center; font-size:.8em; line-height:1.4; padding:.4em .6em; margin:0 0 1.4em; }}
+aside.fiche {{ font-family:sans-serif; border-color:{COUL}; }}
+aside.fiche .fiche-label, aside.fiche .fiche-titre {{ color:{COUL}; }}
+.renvoi-ed, .renvois, .ed-num {{ font-family:sans-serif; color:{COUL}; }}
+.ed-num {{ font-size:.8em; }}
+.seuil {{ text-align:center; margin-top:12%; }}
+.seuil p {{ text-indent:0; margin:.8em 0; }}
+.seuil .fin-livre {{ font-variant:small-caps; }}
+.seuil .ornement {{ margin:1.6em 0; }}
+.seuil h1 {{ font-family:sans-serif; color:{COUL}; border-top:.2em solid {COUL}; border-bottom:.2em solid {COUL}; padding:.8em 0; margin:1.2em 0; }}
+.seuil .ajout {{ text-align:left; }}
+''')
+# 1. index des noms : la concordance devient une page à part ; les signes ajoutés sont étiquetés
+f_=TX+'/index-noms.xhtml'; s=open(f_).read(); i=s.index('<section id="obs-index"'); j=s.index('</section>',i)+10
+conc=s[i:j]; s=s[:i]+s[j:]
+DAG=re.compile(r'\s*<a class="edit" href="#obs-index"[^>]*>†</a>'); nb=len(DAG.findall(s))
+def nom(m):
+    t=m[0]; L=[]
+    k=re.search(r' <a href="(notices\.xhtml#bio-[^"]+)">Notice</a>\.',t)
+    if k: L.append(f'<a href="{k[1]}">notice</a>'); t=t.replace(k[0],'')
+    if DAG.search(t): L.append('<a href="concordance-index.xhtml#obs-index">renvoi discuté</a>'); t=DAG.sub('',t)
+    return t[:-4]+f' <span class="ed-num">[Éd.{NB}num.{NB}: {", ".join(L)}]</span></p>' if L else t
+s=re.sub(r'<p class="nom".*?</p>',nom,s,flags=re.S); assert '†' not in s and 'Notice</a>' not in s and nb>25
+open(f_,'w').write(s)
+a='Les entrées marquées † ne mènent pas'; assert a in conc
+conc=conc.replace(a,'Les entrées suivies de «'+NN+'renvoi discuté'+NN+'» ne mènent pas').replace('Section de l’éditeur numérique. ','').replace('<h2>Concordance critique de l’index</h2>','<h1>Concordance critique de l’index des noms</h1>').replace('href="#','href="index-noms.xhtml#')
+ecrire('concordance-index','Concordance critique de l’index des noms',conc)
+for n_ in('ch005','table-fiches'):
+    f_=f'{TX}/{n_}.xhtml'; s=open(f_).read(); assert 'index-noms.xhtml#obs-index' in s; open(f_,'w').write(s.replace('index-noms.xhtml#obs-index','concordance-index.xhtml#obs-index'))
+# 2. répertoire : renvois entre crochets et étiquetés (la couleur vient du CSS)
+f_=TX+'/repertoire-bibliographique.xhtml'; s=open(f_).read(); s,k=re.subn(r'<span class="renvois">Renvois \(éd\. num\.\)(.*?)</span>',lambda m:f'<span class="renvois">[Éd.{NB}num.{NB}: cité'+re.sub(r'^\s*:','',m[1]).rstrip('.')+']</span>',s); assert k==s.count('class="renvois"')>30; open(f_,'w').write(s)
+# 3. bandeau et classe sur chaque page ajoutée
+for n_ in AJ+['preface']:
+    f_=f'{TX}/{n_}.xhtml'; s=open(f_).read(); i=s.index('<body'); i=s.index('>',i)+1
+    b=s.rindex('</body>'); s=s[:i]+'\n<div class="ajout">'+BAND+s[i:b]+'</div>\n'+s[b:]
+    if 'calcul.css' not in s: s=s.replace('</head>','<link rel="stylesheet" type="text/css" href="../styles/calcul.css"/></head>')
+    open(f_,'w').write(s)
+# 3 bis. légendes descriptives ajoutées aux figures 1 à 13 : seul « Fig. n » est de 1928
+tot=0
+for n_ in('ch004','ch006','ch007'):
+    f_=f'{TX}/{n_}.xhtml'; s=open(f_).read()
+    s,k=re.subn(r'(<figcaption>\s*Fig\.\s*\d+\.) — (.*?)\s*(?:<span class="editorial">)?\(légende de l’éditeur\)(?:</span>)?\.?\s*</figcaption>',lambda m:f'{m[1]} <span class="ed-num">[Éd.{NB}num.{NB}: {m[2].rstrip(". ")}]</span></figcaption>',s,flags=re.S); tot+=k; open(f_,'w').write(s)
+assert tot==13,tot
+# 4. page de séparation
+TIT=dict(zip(AJ,['Postface. 1928, à la veille de l’ordinateur','Abaques recalculés','Ateliers','Notices biographiques','Glossaire','Concordance critique de l’index','Table des fiches explicatives et critiques','Table des illustrations','Index illustré des machines et instruments','Parcours thématiques','Chronologie','Note de l’éditeur numérique']))
+GR=[('À lire',AJ[:3]),('Pour consulter',AJ[3:11]),('Sur cette édition',AJ[11:])]
+som=''.join(f'<h2>{g}</h2><ul>'+''.join(f'<li><a href="{x}.xhtml">{TIT[x]}</a></li>' for x in l)+'</ul>' for g,l in GR)
+ecrire('complements','Compléments de l’éditeur numérique','<section class="seuil" id="complements"><p class="fin-livre">Fin du livre de Maurice d’Ocagne</p><p>Paris, Gauthier-Villars, 1928</p><p class="ornement">* * *</p><h1>Compléments de l’éditeur numérique</h1><p>2026</p><div class="ajout editeur"><p>'+typo('Rien de ce qui suit n’est de Maurice d’Ocagne. Ces pages modernes ont été ajoutées pour aider à lire et à consulter son livre.')+'</p><p>'+typo('Dans tout le volume, ce qui vient de l’éditeur numérique est en bleu-vert ou bordé de cette couleur, dans une police sans empattement, et porte toujours une étiquette : « Complément de l’éditeur », « Fiche explicative », « Note critique » ou « Éd. num. ». Les étiquettes suffisent sur un écran en noir et blanc.')+'</p>'+som+'</div></section>')
+# 5. sommaire : un seul chapitre regroupe les ajouts
+lk=lambda x:f'<li><a href="text/{x}.xhtml">{TIT[x]}</a></li>'
+n=open(E+'/nav.xhtml').read(); i=n.index('<li><a href="text/postface.xhtml">'); j=n.index('</ol></nav>',i)
+n=n[:i]+'<li><a href="text/complements.xhtml">COMPLÉMENTS DE L’ÉDITEUR NUMÉRIQUE (2026)</a><ol>'+''.join(map(lk,AJ))+'</ol></li>'+n[j:]
+open(E+'/nav.xhtml','w').write(n)
+c=open(E+'/toc.ncx').read(); i=c.index('<navPoint id="np-postface">'); j=c.index('</navMap>')
+pt=lambda i,t,k='':f'<navPoint id="np-{i}"><navLabel><text>{t}</text></navLabel><content src="text/{i}.xhtml"/>{k}</navPoint>'
+c=c[:i]+pt('complements','COMPLÉMENTS DE L’ÉDITEUR NUMÉRIQUE (2026)',''.join(pt(x,TIT[x]) for x in AJ))+c[j:]; open(E+'/toc.ncx','w').write(c)
+# 6. manifeste et épine
+o=open(E+'/content.opf').read()
+o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in('complements','concordance-index'))+'</manifest>')
+for a,b in(('<itemref idref="postface"/>','<itemref idref="complements"/><itemref idref="postface"/>'),('<itemref idref="glossaire"/>','<itemref idref="glossaire"/><itemref idref="concordance-index"/>')): assert o.count(a)==1; o=o.replace(a,b)
+open(E+'/content.opf','w').write(o)
