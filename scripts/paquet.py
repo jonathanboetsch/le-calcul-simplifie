@@ -1,13 +1,13 @@
 # exécuté par construire.py : titre, css, images, navigation, manifeste
 import cv2,glob
-VER='0.16.1'
+VER='0.17.0'
 maj('title_page',lambda s:re.sub(r'<h1 class="title">.*?</div>','''<h1 class="title">Le Calcul simplifié<br/>par les procédés mécaniques et graphiques</h1>
   <p class="subtitle">Esquisse générale comprenant :</p><p class="subtitle">Calcul mécanique. — Calcul graphique.<br/>Calcul graphomécanique.<br/>Calcul nomographique. — Calcul nomomécanique.</p>
   <p class="subtitle">par</p><p class="author"><strong>Maurice d’Ocagne</strong></p><p class="subtitle">Membre de l’Institut<br/>Professeur à l’École Polytechnique</p>
   <p class="subtitle">Troisième édition<br/>avec une rédaction entièrement renouvelée et de nombreuses additions</p>
   <p class="publisher">Paris<br/>Gauthier-Villars et C<sup>ie</sup>, imprimeurs-libraires<br/>du Bureau des Longitudes, de l’École Polytechnique<br/>Quai des Grands-Augustins, 55</p>
   <p class="date">1928</p>
-  <div class="rights">Édition numérique annotée, version %s, décembre 2026. Numérisation : Bibliothèque nationale de France, Gallica.</div>'''.replace(' :',NB+':')%VER,s,flags=re.S))
+  <div class="rights">Édition numérique annotée, établie par Jonathan Boetsch, 2026. Version %s.<br/>Images : source gallica.bnf.fr / Bibliothèque nationale de France.<br/><a href="mentions.xhtml">Mentions</a></div>'''.replace(' :',NB+':')%VER,s,flags=re.S))
 open(E+'/styles/calcul.css','a').write('''
 /* v0.12 : répertoire, index, table de 1928 */
 .biblio { text-indent:-1.6em; margin:.45em 0 .45em 1.6em; }

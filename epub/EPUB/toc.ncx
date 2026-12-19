@@ -11,7 +11,7 @@
     <text>Le Calcul simplifié par les procédés mécaniques et graphiques</text>
   </docTitle>
   <navMap>
-    <navPoint id="np-preface"><navLabel><text>Préface de l’édition numérique</text></navLabel><content src="text/preface.xhtml"/></navPoint><navPoint id="navPoint-0">
+    <navPoint id="np-mentions"><navLabel><text>Mentions</text></navLabel><content src="text/mentions.xhtml"/></navPoint><navPoint id="np-preface"><navLabel><text>Préface de l’édition numérique</text></navLabel><content src="text/preface.xhtml"/></navPoint><navPoint id="navPoint-0">
       <navLabel>
         <text>Le Calcul simplifié par les procédés mécaniques et graphiques</text>
       </navLabel>

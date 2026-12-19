@@ -52,3 +52,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## v0.16.0
 - Toute règle visuelle va dans `sources/charte.css`. Ne pas colorer les liens ; couleur réservée à l éditeur.
+
+## v0.17.0
+- Choix de l utilisateur : ne pas éclaircir les photographies. Mentions : `sources/mentions.txt`. Couverture : `scripts/couverture.py`.
