@@ -1,6 +1,6 @@
 # exécuté par construire.py : titre, css, images, navigation, manifeste
 import cv2,glob
-VER='0.14.0'
+VER='0.14.1'
 maj('title_page',lambda s:re.sub(r'<h1 class="title">.*?</div>','''<h1 class="title">Le Calcul simplifié<br/>par les procédés mécaniques et graphiques</h1>
   <p class="subtitle">Esquisse générale comprenant :</p><p class="subtitle">Calcul mécanique. — Calcul graphique.<br/>Calcul graphomécanique.<br/>Calcul nomographique. — Calcul nomomécanique.</p>
   <p class="subtitle">par</p><p class="author"><strong>Maurice d’Ocagne</strong></p><p class="subtitle">Membre de l’Institut<br/>Professeur à l’École Polytechnique</p>
@@ -60,10 +60,12 @@ def notice(x):
     nom,dates,t,p,i,w=x; d=''
     if dates:
         d=dates.replace('-','–')
-        if w: d=f'<a href="https://{w[:2]}.wikipedia.org/wiki/{U_.quote(w[3:],safe="_(),")}">{d}</a>'
+        if w:
+            u=w if w.startswith('http') else f'https://{w[:2]}.wikipedia.org/wiki/{U_.quote(w[3:],safe="_(),")}'
+            d=f'<a href="{u}">{d}</a>'
         d=f' ({d})'
     return f'<p id="bio-{i}"><strong>{nom}</strong>{d}. {typo(t)} <a href="{ancre(p)}">P.{NB}{p}</a>{NB}· <a href="index-noms.xhtml#nom-{i}">index</a>.</p>'
-ecrire('notices','Notices biographiques','<section class="editeur notices"><h1 id="notices">Notices biographiques</h1><p class="ouverture">'+typo('Les principaux inventeurs et savants du livre, en quelques lignes. Les faits viennent du texte de d’Ocagne. Les dates de vie, et la qualité des personnes quand le livre ne la donne pas, viennent de Wikipédia : le lien est sur les dates. Sans date, aucune source n’a été trouvée pendant ce travail.')+'</p>'+''.join(map(notice,NOT))+'</section>')
+ecrire('notices','Notices biographiques','<section class="editeur notices"><h1 id="notices">Notices biographiques</h1><p class="ouverture">'+typo('Les principaux inventeurs et savants du livre, en quelques lignes. Les faits viennent du texte de d’Ocagne. Les dates de vie, et la qualité des personnes quand le livre ne la donne pas, viennent de Wikipédia : le lien est sur les dates. Pour Carissan, Culmann, Genaille, Lallemand, Malassis et Massau, elles viennent d’études spécialisées, citées à la fin de la notice.')+'</p>'+''.join(map(notice,NOT))+'</section>')
 def lien(s):
     for x in NOT:
         a=f'id="nom-{x[4]}"'; assert s.count(a)==1,x; i=s.index('</p>',s.index(a)); s=s[:i]+f' <a href="notices.xhtml#bio-{x[4]}">Notice</a>.'+s[i:]

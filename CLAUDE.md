@@ -37,3 +37,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 - `sources/notices.txt` (`nom|dates|texte|page|id d'index|langue:article Wikipédia`) et `sources/ateliers.txt` (`[[CODE:nom]]` insère `ateliers/nom.py` et sa sortie `nom.out`, à régénérer si le programme change).
 - `scripts/dessiner_planches.py sources/ateliers` : planches A4 et figures des ateliers.
 - Reste à faire : collation des p. 1 à 181 sur l'image (reportée pour son coût), essai KOReader, photographies sombres.
+
+## v0.14.1
+- Dans `notices.txt`, le dernier champ accepte aussi une adresse complète (http…). Points ouverts : voir le rapport v0.14.1.
