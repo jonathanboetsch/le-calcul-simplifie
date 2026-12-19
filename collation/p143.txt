@@ -1,0 +1,7 @@
+C'est là ce qu'a fait, pour ses abaques hexagonaux M. Lallemand qui, le premier, de concert avec M. Eugène Prévot, a fait un usage systématique des échelles binaires, auxquelles d'autres auteurs avaient eu recours en certains cas particuliers, sans sembler apercevoir la généralité de l'emploi qui en pouvait être fait. Voici (fig. 42) le type schématique d'un
+Fig. 42.
+abaque hexagonal à six variables, représentatif d'une équation de la forme
+f(z_1, z_2) + g(z_3, z_4) + h(z_5, z_6) = 0.
+On voit qu'un tel abaque se dissocie, en fait en quatre nomogrammes partiels représentatifs respectivement des équations
+f(z_1, z_2) = ζ, g(z_3, z_4) = ζ_3, h(z_5, z_6) = ζ_5, ζ_1 + ζ_3 + ζ_5 = 0.
+NOTES Si l'une des trois premières de ces quatre équations, la première par exemple, est elle-même linéaire par rapport à des fonctions des deux variables z_1 et z_2 qu'elle contient, elle pourra elle aussi être représentée

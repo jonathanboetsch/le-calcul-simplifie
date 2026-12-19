@@ -1,0 +1,9 @@
+Machines à résoudre les équations.
+Toute équation algébrique à coefficients réels peut, par un groupement convenable de ses termes, s'écrire sous la forme
+(1) A_1x^m_1 + A_2x^m_2 − A_3x^m_3 + ... = B_1x^n_1 + B_2x^n_2 + B_3x^n_3 + ...,
+dans laquelle chaque membre ne comprend que des termes positifs.
+Si nous posons, d'une manière générale,
+(2) x^m_i = X_i, x^n_i = Y_i,
+et si, à chacune des variables x, X_1, X_2, ..., Y_1, Y_2, ..., nous faisons correspondre un arithmophore logarithmique, nous pouvons lier individuellement chaque arithmophore de X_i ou de Y_i à celui de x, de façon à réaliser les relations (2) puisqu'il ne s'agit là que d'établir des rapports constants m_i ou n_i de vitesses angulaires entre ces arithmophores. Cela fait, on formera, sur d'autres arithmophores, comme il a été dit plus haut, les produits A_iX_i et B_iY_i, puis, au moyen de fusées sans fin, telles que celles qui ont été ci-dessus décrites, on pourra, de proche en proche, effectuer les sommations A_1X_1 + A_2X_2 + ... et B_1Y_1 + B_2Y_2 + ... sur deux autres arithmophores A et B. Dans ces conditions, si l'on fait tourner l'arithmophore de x, on lit, à chaque instant, sur les arithmophores A et B, les valeurs de ΣA_iX_i et de ΣB_iY_i, et, lorsque ces lectures deviennent égales, la valeur de x correspondante est une racine de l'équation donnée.
+Tel est le principe de la machine à résoudre les équations algébriques de Torres, dans le cas où il ne s'agit d'obtenir que les racines réelles d'équations à coefficients réels. Le premier modèle d'une machine de ce type, construit par
+NOTES On n'obtient évidemment ainsi que les racines positives. Il suffit de traiter de même la transformée en − x pour obtenir les valeurs absolues des racines négatives.

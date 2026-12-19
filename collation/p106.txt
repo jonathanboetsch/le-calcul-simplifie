@@ -1,0 +1,9 @@
+et de tirer la parallèle MM_1 à Pm'_1 pour que, MN étant parallèle à Ox, on ait NM_1 = a_1z_1.
+Cela permet, en portant sur Ox les segments m_1m_2 = a_2, m_2m_3 = a_3, ..., et, sur Oy, Om'_2 = z_2, Om' = z'_3, ..., d'obtenir, au moyen de la ligne polygonale MM_1M_2M_3..., dont les côtés sont parallèles aux rayons Pm'_1, Pm'_2, Pm'_3, ..., la valeur de a_1z_1 + a_2z_2 + a_3z_3 + ....
+Si donc l'ordonnée relative de M_n par rapport à M, mesurée avec le module μ_1, est a, on voit que
+a_1z_1 + a_2z_2 + a_3z_3 + ... + a_nz_n = a.
+Par suite, si, ayant porté les coefficients a_1, a_2, a_3, ..., a_n, sur Ox, tiré les lignes de rappel de leurs extrémités, et marqué sur la première et la dernière les points M et M_n dont la différence d'ordonnées soit a (constituant ainsi ce qu'on peut appeler un schéma graphique de l'équation ci-dessus), on voit que toute ligne polygonale partant de M pour aboutir à M_n, et dont tous les sommets intermédiaires se trouvent respectivement sur les lignes de rappel correspondantes, déterminera, par les directions de ses côtés, un système de valeurs de z_1, z_2, z_3, ..., z_n, satisfaisant à l'équation donnée. En conséquence, si l'on applique ce mode de représentation aux n équations d'un système linéaire à n inconnues, on aura résolu ce système, si l'on parvient à fermer les schémas graphiques correspondants par des lignes polygonales ayant mêmes directions de côtés successifs, résultat qu'un théorème de Massau permet d'atteindre par application d'une méthode de fausse position.
+Une autre méthode, fondée sur un ingénieux procédé d'élimination graphique, a été donnée par M. Van den Berg.
+Nous avons fait voir que la méthode de Lill pour la résolution graphique, par un rapide tâtonnement, des équations algébriques de degré quelconque, pouvait, elle aussi, être
+NOTES 5, n^os 13 et 14 ; 7, n^o 233.
+7, n^o 232.

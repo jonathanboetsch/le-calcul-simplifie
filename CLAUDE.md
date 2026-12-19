@@ -46,3 +46,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## v0.15.1
 - Ne jamais lier une note (aside footnote) ailleurs que depuis son appel : KOReader l afficherait en bas de page. `separation.py` redirige vers l appel. KOReader testé par l utilisateur : bandeau et filet visibles, police imposée par ses réglages.
+
+## Collation
+- Voir `collation/REGISTRE.md` et `scripts/collation.py`. Essai du 19 décembre 2026 : 6 pages denses, 0 faute de transcription.

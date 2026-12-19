@@ -1,0 +1,8 @@
+où
+A_m = a_m(cos α_m + i sin α_m), x = ρ (cos ω + i sin ω),
+qui, par application de la formule de Moivre, se scinde en
+(4) Σa_mρ^m sin (α_m + mω) = 0, Σa_mρ^m cos (α_m + mω) = 0.
+Les modules ρ et a_m peuvent être représentés par des
+Fig. 62.
+arithmophores logarithmiques, les arguments ω et α_m par des disques pourvus d'une graduation angulaire ordinaire et qui peuvent être dits des arithmophores angulaires.
+L'opération consistant à former, au moyen de tels arithmophores, les sommes α_m + mω = θ_m n'offre aucune difficulté. La construction, par des arithmophores, de log a_mρ^m sin θ_m et de log a_mρ^m cos θ_m se heurte à la difficulté que sin θ_m et cos θ_m sont susceptibles de passer par des valeurs négatives ; mais on lève cette difficulté par un artifice analogue à celui mis
