@@ -43,3 +43,6 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## v0.15.0
 - `scripts/separation.py` (appelé par paquet.py) sépare les ajouts : classe `ajout`, bandeau, `ed-num`, page `complements`. Toute nouvelle page ajoutée doit entrer dans la liste `AJ` et dans `TIT`.
+
+## v0.15.1
+- Ne jamais lier une note (aside footnote) ailleurs que depuis son appel : KOReader l afficherait en bas de page. `separation.py` redirige vers l appel. KOReader testé par l utilisateur : bandeau et filet visibles, police imposée par ses réglages.

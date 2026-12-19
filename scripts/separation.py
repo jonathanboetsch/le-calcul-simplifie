@@ -67,3 +67,23 @@ o=open(E+'/content.opf').read()
 o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in('complements','concordance-index'))+'</manifest>')
 for a,b in(('<itemref idref="postface"/>','<itemref idref="complements"/><itemref idref="postface"/>'),('<itemref idref="glossaire"/>','<itemref idref="glossaire"/><itemref idref="concordance-index"/>')): assert o.count(a)==1; o=o.replace(a,b)
 open(E+'/content.opf','w').write(o)
+# 7. KOReader affiche en bas de page toute note visée par un lien : hors appels de note, viser l'appel et non la note
+RET={}
+for f_ in glob.glob(TX+'/*.xhtml'):
+    for m in re.finditer(r'<aside\b([^>]*)>(.*?)</aside>',open(f_).read(),re.S):
+        if 'footnote' not in m[1]: continue
+        i=re.search(r'\bid="([^"]+)"',m[1])[1]
+        for a in re.findall(r'<a\b[^>]*>',m[2]):
+            if 'doc-backlink' in a: RET[(os.path.basename(f_),i)]=re.search(r'href="#([^"]+)"',a)[1]; break
+NL={}
+for f_ in glob.glob(TX+'/*.xhtml'):
+    b_=os.path.basename(f_); s=open(f_).read()
+    def vers(m):
+        t=m[0]
+        if 'noteref' in t: return t
+        h=re.search(r'href="([^"#]*)#([^"]+)"',t)
+        if not h or (h[1] or b_,h[2]) not in RET: return t
+        NL[b_]=NL.get(b_,0)+1; return t.replace(h[0],f'href="{h[1]}#{RET[(h[1] or b_,h[2])]}"')
+    n_=re.sub(r'<a\b[^>]*>',vers,s)
+    if n_!=s: open(f_,'w').write(n_)
+print('notes',len(RET),'liens redirigés',NL)
