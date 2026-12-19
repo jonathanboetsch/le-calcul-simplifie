@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="fr" xml:lang="fr"><head><meta charset="utf-8"/><title>Ateliers</title><link rel="stylesheet" href="../styles/calcul.css" type="text/css"/></head><body epub:type="backmatter">
+<section class="editeur"><h1 id="ateliers">Ateliers</h1>
+<p class="ouverture">Le plus sûr moyen de comprendre ces instruments est de s’en servir. Voici trois objets à imprimer et quatre courts programmes.</p>
+<p>Les planches se trouvent dans le fichier « planches_a_imprimer.pdf », fourni avec cette édition. Imprimez-les en A4, à 100 %, puis contrôlez le trait de 50 mm au bas de la feuille. Un papier épais convient mieux. Les programmes sont fournis à part, en fichiers .py ; ils demandent seulement Python 3.</p>
+<h2 id="atelier-neper">1. Les bâtons de Néper</h2>
+<p>Principe : <a href="ch004.xhtml#pdf-27">p. 7</a>. Découpez les bâtons et gardez la colonne marquée ×. Le jeu est double, pour écrire un nombre où un chiffre se répète.</p>
+<figure id="fig-atelier-neper"><img src="../media/atelier_neper.png" alt="Bâtons 3, 6 et 5 placés côte à côte, lignes 6, 7 et 8. Sur la ligne 7 se lisent 2 et 1, puis 4 et 2, puis 3 et 5, séparés par des diagonales." width="1408" height="960"/><figcaption>Les bâtons 3, 6 et 5, lignes 6 à 8.</figcaption></figure>
+<p><strong>Essai : 365 × 7.</strong> Posez 3, 6 et 5 côte à côte et lisez la ligne 7. Additionnez le long des diagonales, de droite à gauche : 5 ; puis 2 + 3 = 5 ; puis 1 + 4 = 5 ; puis 2. Le produit est 2555.</p>
+<p><strong>À vous :</strong> 365 × 8. Cette fois, une diagonale dépasse 9 et il faut reporter une retenue. Réponse : 2920.</p>
+<h2 id="atelier-genaille">2. Les réglettes de Genaille</h2>
+<p>Principe : <a href="ch004.xhtml#pdf-30">p. 10</a>. Ici, il n’y a plus rien à additionner : les triangles noirs portent la retenue.</p>
+<figure id="fig-atelier-genaille"><img src="../media/atelier_genaille.png" alt="Réglettes 4, 2, 4, 5 et 7, ligne 8. Les chiffres entourés sont, de droite à gauche, 6, 5, 6, 9, 3 et 3." width="992" height="576"/><figcaption>42457 × 8. Les cercles marquent les chiffres à lire.</figcaption></figure>
+<ol>
+<li>Posez les réglettes 4, 2, 4, 5, 7 à droite de l’index ×.</li>
+<li>Dans la bande du multiplicateur 8, partez du chiffre le plus haut de la réglette de droite : 6.</li>
+<li>Le triangle qui touche ce chiffre a sa pointe à gauche. Elle désigne le chiffre suivant : 5.</li>
+<li>Continuez jusqu’à l’index : 6, 9, 3, 3.</li>
+</ol>
+<p>Les chiffres viennent de droite à gauche. Le produit est 339656.</p>
+<p><strong>Pourquoi cela marche.</strong> Pour un chiffre <i>d</i>, un multiplicateur <i>m</i> et une retenue <i>r</i>, on calcule <i>d</i> × <i>m</i> + <i>r</i>. Le chiffre des unités est écrit à la hauteur <i>r</i>. La pointe du triangle est placée à la hauteur de la nouvelle retenue.</p>
+<h2 id="atelier-nomogramme">3. L’abaque à points alignés</h2>
+<p>Principe : <a href="p4-calcul-nomographique.xhtml#page-125">p. 125</a>. Tracé détaillé : <a href="abaques-recalcules.xhtml#recalcul-37">abaques recalculés</a>. Les deux échelles extérieures vont de 1 à 10 et l’échelle centrale de 1 à 100.</p>
+<p><strong>Essai : 3 × 8.</strong> Tendez un fil de 3, à gauche, à 8, à droite. Il coupe l’échelle centrale un peu avant 25 : le résultat est 24. Pour diviser, faites passer le fil par le dividende, au centre, et par le diviseur, à gauche.</p>
+<p><strong>À observer.</strong> Les graduations se resserrent vers le haut, mais l’erreur relative de lecture reste à peu près la même partout. C’est une propriété de l’échelle logarithmique.</p>
+<h2 id="programmes">4. Quatre machines en Python</h2>
+<p>Chaque programme imite le geste de la machine plutôt que de demander directement le résultat à l’ordinateur. Changez les nombres du début pour faire d’autres essais.</p>
+<h3 id="prog-neper">Les diagonales de Néper</h3>
+<pre><code># Batons de Neper : produit par un chiffre
+n = 365
+m = 7
+ret = 0
+res = &quot;&quot;
+ch = [int(c) for c in str(n)]
+for c in reversed(ch):
+    p = c * m
+    diz, uni = p // 10, p % 10
+    s = uni + ret
+    res = str(s % 10) + res
+    ret = diz + s // 10
+    print(c, &quot;x&quot;, m, &quot;=&quot;, diz, &quot;/&quot;, uni)
+print(n, &quot;x&quot;, m, &quot;=&quot;, str(ret) + res)</code></pre><p class="resultat">Résultat :</p><pre><samp>5 x 7 = 3 / 5
+6 x 7 = 4 / 2
+3 x 7 = 2 / 1
+365 x 7 = 2555</samp></pre>
+<h3 id="prog-genaille">Le chemin des triangles</h3>
+<p>La variable <code>ligne</code> est la hauteur où l’on se trouve. C’est aussi la retenue.</p>
+<pre><code># Reglettes de Genaille : suivre les triangles
+n = 42457
+m = 8
+ligne = 0
+res = &quot;&quot;
+ch = [int(c) for c in str(n)]
+for c in reversed(ch):
+    v = c * m + ligne
+    print(&quot;reglette&quot;, c, &quot;ligne&quot;, ligne,
+          &quot;-&gt;&quot;, v % 10)
+    res = str(v % 10) + res
+    ligne = v // 10
+print(n, &quot;x&quot;, m, &quot;=&quot;, str(ligne) + res)</code></pre><p class="resultat">Résultat :</p><pre><samp>reglette 7 ligne 0 -&gt; 6
+reglette 5 ligne 5 -&gt; 5
+reglette 4 ligne 4 -&gt; 6
+reglette 2 ligne 3 -&gt; 9
+reglette 4 ligne 1 -&gt; 3
+42457 x 8 = 339656</samp></pre>
+<h3 id="prog-scheutz">Les deux temps de la machine Scheutz</h3>
+<p>À l’aller, la machine ajoute une partie des différences ; au retour, les autres (<a href="annexe-scheutz.xhtml#note-scheutz">note annexe II</a>). Les valeurs de départ sont celles de la <a href="annexe-scheutz.xhtml#fig-67">figure 67</a>. La première colonne donne 17, puis 41, comme dans le livre.</p>
+<pre><code># Machine Scheutz : deux demi-courses
+# valeurs de la figure 67
+u, d1, d2, d3, d4 = 4, 7, 6, 3, 2
+for tour in range(5):
+    # aller : differences impaires
+    d1, d3 = d1 + d2, d3 + d4
+    # retour : u et differences paires
+    u, d2 = u + d1, d2 + d3
+    print(u, d1, d2, d3, d4)</code></pre><p class="resultat">Résultat :</p><pre><samp>17 13 11 5 2
+41 24 18 7 2
+83 42 27 9 2
+152 69 38 11 2
+259 107 51 13 2</samp></pre>
+<h3 id="prog-tchebichef">La retenue continue de Tchebichef</h3>
+<p>Dans cette machine, un tambour avance d’un dixième de chiffre quand son voisin de droite avance d’un chiffre (<a href="ch007.xhtml#pdf-58">p. 38</a>). Les chiffres ne sont donc pas alignés. Pour lire, il faut retirer l’avance due au tambour de droite.</p>
+<pre><code># Retenue continue de Tchebichef
+def tambours(n, k):
+    # position de chaque tambour,
+    # en chiffres
+    return [n / 10**i % 10
+            for i in range(k)]
+
+def lire(pos):
+    # on retire l&#x27;avance due
+    # au tambour de droite
+    res, avance = &quot;&quot;, 0
+    for p in pos:
+        c = int(round(p - avance)) % 10
+        res = str(c) + res
+        avance = (c + avance) / 10
+    return res
+
+for n in (8, 9, 10, 99, 100, 365):
+    pos = tambours(n, 3)
+    print(lire(pos), pos)</code></pre><p class="resultat">Résultat :</p><pre><samp>008 [8.0, 0.8, 0.08]
+009 [9.0, 0.9, 0.09]
+010 [0.0, 1.0, 0.1]
+099 [9.0, 9.9, 0.99]
+100 [0.0, 0.0, 1.0]
+365 [5.0, 6.5, 3.65]</samp></pre>
+<p>Regardez 99 : le deuxième tambour est en 9,9, tout près du 0. Il affiche pourtant bien un 9. L’œil suit la ligne ondulée ; le programme fait la soustraction.</p>
+<p class="signature">Ateliers conçus par l’éditeur numérique, 2026. Les programmes ont été exécutés et leurs résultats, reproduits ici, n’ont pas été retouchés.</p>
+</section>
+</body></html>

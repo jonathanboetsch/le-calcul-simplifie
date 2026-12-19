@@ -32,3 +32,8 @@ Reprendre le projet à partir de `Calcul_simplifie_1928_v0.11.3_restaure.epub`, 
 
 ## Limites de cette passation
 Le PDF original, les scripts du précédent environnement et les éventuels travaux non sauvegardés ne sont pas inclus. Les récupérer depuis le projet initial si disponibles. Les rapports décrivent les tests historiques ; ils ne constituent pas une nouvelle validation. La v0.11.3 est le dernier état retrouvé, pas une édition intégrale.
+
+## v0.14.0 (19 décembre 2026)
+- `sources/notices.txt` (`nom|dates|texte|page|id d'index|langue:article Wikipédia`) et `sources/ateliers.txt` (`[[CODE:nom]]` insère `ateliers/nom.py` et sa sortie `nom.out`, à régénérer si le programme change).
+- `scripts/dessiner_planches.py sources/ateliers` : planches A4 et figures des ateliers.
+- Reste à faire : collation des p. 1 à 181 sur l'image (reportée pour son coût), essai KOReader, photographies sombres.

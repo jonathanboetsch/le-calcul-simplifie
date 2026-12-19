@@ -1,6 +1,6 @@
 # exécuté par construire.py : titre, css, images, navigation, manifeste
 import cv2,glob
-VER='0.13.0'
+VER='0.14.0'
 maj('title_page',lambda s:re.sub(r'<h1 class="title">.*?</div>','''<h1 class="title">Le Calcul simplifié<br/>par les procédés mécaniques et graphiques</h1>
   <p class="subtitle">Esquisse générale comprenant :</p><p class="subtitle">Calcul mécanique. — Calcul graphique.<br/>Calcul graphomécanique.<br/>Calcul nomographique. — Calcul nomomécanique.</p>
   <p class="subtitle">par</p><p class="author"><strong>Maurice d’Ocagne</strong></p><p class="subtitle">Membre de l’Institut<br/>Professeur à l’École Polytechnique</p>
@@ -30,6 +30,9 @@ aside.fiche ul { margin:.5em 0; padding-left:1.2em; }
 .editeur dt { margin-top:.8em; font-weight:bold; } .editeur dd { margin:.1em 0 0 1.2em; } dfn { font-style:normal; }
 .signature { text-indent:0; font-size:.88em; font-style:italic; margin-top:1.5em; }
 .sources { font-size:.88em; padding-left:1.8em; overflow-wrap:anywhere; }
+.editeur pre { font-size:.72em; line-height:1.35; text-align:left; white-space:pre-wrap; overflow-wrap:anywhere; border-left:2px solid; padding:.2em 0 .2em .7em; margin:.7em 0; }
+.resultat { text-indent:0; margin:.6em 0 0; font-size:.88em; } #fig-atelier-neper img { width:60%; }
+.notices p { text-indent:0; margin:.8em 0; }
 #fig-68 img { width:80%; } #fig-69 img { width:65%; }
 ''')
 # ---------- v0.13 : appareil critique ----------
@@ -46,6 +49,26 @@ ecrire('abaques-recalcules','Abaques recalculés','<section class="editeur">'+te
 G=[l.rstrip('\n').split('|') for l in open(SRC+'/glossaire.txt')]
 idg=lambda t:'g-'+re.sub('[^a-z0-9]+','-',''.join(c for c in unicodedata.normalize('NFD',t.lower()) if not unicodedata.combining(c))).strip('-')
 ecrire('glossaire','Glossaire','<section epub:type="glossary" id="glossaire" class="editeur"><h1>Glossaire</h1><p class="ouverture">Les mots forgés ou précisés par d’Ocagne, expliqués en termes simples par l’éditeur numérique. Le lien mène à la page où l’auteur définit ou emploie le mot.</p><dl>'+''.join(f'<dt id="{idg(t)}"><dfn>{t}</dfn></dt><dd>{typo(d)} <a href="{ancre(p)}">P.{NB}{p}</a>.</dd>' for t,d,p in G)+'</dl></section>')
+# ---------- v0.14 : ateliers et notices ----------
+import html as H_, urllib.parse as U_
+def code(m):
+    q=lambda e:H_.escape(open(f'{SRC}/ateliers/{m[1]}.{e}').read().rstrip())
+    return f'<pre><code>{q("py")}</code></pre><p class="resultat">Résultat{NB}:</p><pre><samp>{q("out")}</samp></pre>'
+ecrire('ateliers','Ateliers','<section class="editeur">'+re.sub(r'\[\[CODE:(\w+)\]\]',code,texte('ateliers'))+'</section>')
+NOT=[l.rstrip('\n').split('|') for l in open(SRC+'/notices.txt')]
+def notice(x):
+    nom,dates,t,p,i,w=x; d=''
+    if dates:
+        d=dates.replace('-','–')
+        if w: d=f'<a href="https://{w[:2]}.wikipedia.org/wiki/{U_.quote(w[3:],safe="_(),")}">{d}</a>'
+        d=f' ({d})'
+    return f'<p id="bio-{i}"><strong>{nom}</strong>{d}. {typo(t)} <a href="{ancre(p)}">P.{NB}{p}</a>{NB}· <a href="index-noms.xhtml#nom-{i}">index</a>.</p>'
+ecrire('notices','Notices biographiques','<section class="editeur notices"><h1 id="notices">Notices biographiques</h1><p class="ouverture">'+typo('Les principaux inventeurs et savants du livre, en quelques lignes. Les faits viennent du texte de d’Ocagne. Les dates de vie, et la qualité des personnes quand le livre ne la donne pas, viennent de Wikipédia : le lien est sur les dates. Sans date, aucune source n’a été trouvée pendant ce travail.')+'</p>'+''.join(map(notice,NOT))+'</section>')
+def lien(s):
+    for x in NOT:
+        a=f'id="nom-{x[4]}"'; assert s.count(a)==1,x; i=s.index('</p>',s.index(a)); s=s[:i]+f' <a href="notices.xhtml#bio-{x[4]}">Notice</a>.'+s[i:]
+    return s
+maj('index-noms',lien)
 maj('ch007',lambda s:s.replace('mutiaxial','muliaxial'))
 for k in (35,37,48):
     def aj(s,k=k):
@@ -57,6 +80,8 @@ maj('p1-calcul-mecanique-p074-083',lambda s:re.sub(r'(<aside[^>]*id="fiche-babba
 for f in glob.glob(SRC+'/figures/*.png'): shutil.copy(f,E+'/media/')
 ABQ=['abaque35','abaque37','abaque37bis','abaque48','superposition48']
 for k in ABQ: shutil.copy(f'{SRC}/abaques/{k}.png',E+'/media/')
+ATL=['atelier_neper','atelier_genaille']
+for k in ATL: shutil.copy(f'{SRC}/ateliers/{k}.png',E+'/media/')
 shutil.copy(SRC+'/cover.jpg',E+'/media/cover.jpg')
 for f in glob.glob(TX+'/*.xhtml'):
     s=open(f).read()
@@ -81,7 +106,7 @@ n=n.replace('<a href="#toc" epub:type="toc">Table des matières</a>\n    </li>',
 a='<li id="toc-li-1">'; assert a in n
 n=n.replace(a,'<li><a href="text/preface.xhtml">Préface de l’édition numérique</a></li>'+a,1)
 a='<li><span>Outils de lecture de l’éditeur</span><ol>'; assert a in n
-n=n.replace(a,'<li><a href="text/postface.xhtml">Postface. 1928, à la veille de l’ordinateur</a></li><li><a href="text/abaques-recalcules.xhtml">Abaques recalculés</a></li>'+a+'<li><a href="text/glossaire.xhtml">Glossaire</a></li>')
+n=n.replace(a,'<li><a href="text/postface.xhtml">Postface. 1928, à la veille de l’ordinateur</a></li><li><a href="text/abaques-recalcules.xhtml">Abaques recalculés</a></li><li><a href="text/ateliers.xhtml">Ateliers</a></li>'+a+'<li><a href="text/notices.xhtml">Notices biographiques</a></li><li><a href="text/glossaire.xhtml">Glossaire</a></li>')
 open(E+'/nav.xhtml','w').write(n)
 c=open(E+'/toc.ncx').read(); NP=lambda x:f'<navPoint id="{x[0]}"><navLabel><text>{x[2]}</text></navLabel><content src="text/{x[0]}.xhtml#{x[1]}"/></navPoint>'
 m=re.search(r'<navPoint id="[^"]+"><navLabel><text>I. — Machine arithmétique de Tchebichef</text></navLabel><content [^>]*/></navPoint>',c); assert m
@@ -89,13 +114,13 @@ c=c.replace(m[0]+'</navPoint>',m[0]+''.join(map(NP,NEUF))+'</navPoint>'+''.join(
 m=re.search(r'<navPoint id="index-parcours">.*?</navPoint>',c); c=c.replace(m[0],m[0]+'<navPoint id="chronologie"><navLabel><text>Chronologie</text></navLabel><content src="text/chronologie.xhtml"/></navPoint>')
 NQ=lambda i,t:f'<navPoint id="np-{i}"><navLabel><text>{t}</text></navLabel><content src="text/{i}.xhtml"/></navPoint>'
 m=re.search(r'<navMap>\s*',c); c=c[:m.end()]+NQ('preface','Préface de l’édition numérique')+c[m.end():]
-i=c.index('<navPoint',c.index('table-matieres-1928.xhtml')); c=c[:i]+NQ('postface','Postface. 1928, à la veille de l’ordinateur')+NQ('abaques-recalcules','Abaques recalculés')+NQ('glossaire','Glossaire')+c[i:]
+i=c.index('<navPoint',c.index('table-matieres-1928.xhtml')); c=c[:i]+NQ('postface','Postface. 1928, à la veille de l’ordinateur')+NQ('abaques-recalcules','Abaques recalculés')+NQ('ateliers','Ateliers')+NQ('notices','Notices biographiques')+NQ('glossaire','Glossaire')+c[i:]
 assert 'index-noms' in c; open(E+'/toc.ncx','w').write(c)
 # manifeste et épine
-o=open(E+'/content.opf').read(); ids=[x[0] for x in NEUF+FINL]+['chronologie']; EDI=['preface','postface','abaques-recalcules','glossaire']
-o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in ids+EDI)+''.join(f'<item id="{k}_png" href="media/{k}.png" media-type="image/png"/>' for k in ABQ)+''.join(f'<item id="fig{k}_png" href="media/fig{k}.png" media-type="image/png"/>' for k in(67,68,69))+'</manifest>')
+o=open(E+'/content.opf').read(); ids=[x[0] for x in NEUF+FINL]+['chronologie']; EDI=['preface','postface','abaques-recalcules','ateliers','notices','glossaire']
+o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in ids+EDI)+''.join(f'<item id="{k}_png" href="media/{k}.png" media-type="image/png"/>' for k in ABQ+ATL)+''.join(f'<item id="fig{k}_png" href="media/fig{k}.png" media-type="image/png"/>' for k in(67,68,69))+'</manifest>')
 o=o.replace('<itemref idref="annexe1"/>','<itemref idref="annexe1"/>'+''.join(f'<itemref idref="{i}"/>' for i in ids[:-1])).replace('<itemref idref="index-parcours"/>','<itemref idref="index-parcours"/><itemref idref="chronologie"/>')
-o=o.replace('<itemref idref="ch001_xhtml"/>','<itemref idref="preface"/><itemref idref="ch001_xhtml"/>').replace('<itemref idref="table-matieres-1928"/>','<itemref idref="table-matieres-1928"/><itemref idref="postface"/><itemref idref="abaques-recalcules"/><itemref idref="glossaire"/>')
+o=o.replace('<itemref idref="ch001_xhtml"/>','<itemref idref="preface"/><itemref idref="ch001_xhtml"/>').replace('<itemref idref="table-matieres-1928"/>','<itemref idref="table-matieres-1928"/><itemref idref="postface"/><itemref idref="abaques-recalcules"/><itemref idref="ateliers"/><itemref idref="notices"/><itemref idref="glossaire"/>')
 assert o.count('idref="glossaire"')==1
 o=re.sub(r'(dcterms:modified">)[^<]+',r'\g<1>'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),o)
 o=o.replace('</metadata>',f'<opf:meta property="schema:version">{VER}</opf:meta></metadata>')

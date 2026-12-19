@@ -74,4 +74,7 @@ aside.fiche ul { margin:.5em 0; padding-left:1.2em; }
 .editeur dt { margin-top:.8em; font-weight:bold; } .editeur dd { margin:.1em 0 0 1.2em; } dfn { font-style:normal; }
 .signature { text-indent:0; font-size:.88em; font-style:italic; margin-top:1.5em; }
 .sources { font-size:.88em; padding-left:1.8em; overflow-wrap:anywhere; }
+.editeur pre { font-size:.72em; line-height:1.35; text-align:left; white-space:pre-wrap; overflow-wrap:anywhere; border-left:2px solid; padding:.2em 0 .2em .7em; margin:.7em 0; }
+.resultat { text-indent:0; margin:.6em 0 0; font-size:.88em; } #fig-atelier-neper img { width:60%; }
+.notices p { text-indent:0; margin:.8em 0; }
 #fig-68 img { width:80%; } #fig-69 img { width:65%; }
