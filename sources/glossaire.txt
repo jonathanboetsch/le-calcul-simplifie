@@ -1,0 +1,37 @@
+Abaque|Tableau graphique de résultats. Le mot vient de Lalanne ; d’Ocagne le réserve surtout aux nomogrammes à lignes.|107
+Abaque anamorphosé|Abaque dont on a espacé les axes selon des fonctions choisies, pour que les courbes deviennent des droites.|116
+Abaque hexagonal|Abaque de Lallemand à trois échelles inclinées à 60°, lu avec un transparent portant trois index.|121
+Actionneur|Organe qui fait tourner un chiffreur du nombre d’unités voulu.|30
+Alignés (points)|Méthode propre à d’Ocagne : une droite tendue entre deux points cotés coupe une troisième échelle au résultat.|125
+Anamorphose|Déformation réglée du quadrillage qui simplifie le tracé. Sans rapport avec l’illusion d’optique.|117
+Arithmologique (machine)|Machine pour les questions de théorie des nombres : divisibilité, congruences.|81
+Arithmophore logarithmique|Double disque de Torres Quevedo : l’un porte les chiffres, l’autre compte les puissances de dix. Une virgule flottante mécanique, dirait-on aujourd’hui.|159
+Barème|Table de calculs tout faits, à une ou deux entrées. Du nom de Barrême.|15
+Chiffreur|Cylindre portant les chiffres de 0 à 9, dont un seul paraît à la lucarne.|29
+Concourantes (lignes)|Dans un abaque, trois lignes cotées passant par un même point donnent une solution.|115
+Cote|Nombre inscrit à côté d’un point ou d’une ligne, qui indique la valeur de la variable.|110
+Course variable (actionneur à)|Actionneur qui se déplace plus ou moins loin selon le chiffre posé.|59
+Dissociation|Découpage d’une équation à plusieurs variables en équations à trois variables, chacune ayant son abaque.|121
+Échelle fonctionnelle|Échelle où la distance à l’origine est proportionnelle à une fonction du nombre, par exemple son logarithme.|110
+Effaceur|Mécanisme de remise à zéro.|31
+Entraîneur|Mécanisme unique, souvent une manivelle, qui met en mouvement tous les actionneurs à la fois.|31
+Fusée sans fin|Roue dentée en hélice de Torres Quevedo, dont le rapport d’engrenage varie de façon continue. Elle réalise une fonction.|162
+Index|Droite ou repère que l’on pose sur le nomogramme pour faire la lecture.|130
+Inscripteur à chiffres|Dispositif où chaque chiffre du nombre est marqué séparément.|18
+Inscripteur à cotes|Échelle graduée sur laquelle on lit le nombre à vue.|18
+Intégraphe|Instrument qui trace la courbe intégrale d’une courbe donnée.|98
+Intégromètre|Instrument qui mesure la valeur d’une intégrale. Le planimètre en est un.|95
+Interpolation à vue|Estimation, à l’œil, d’une valeur entre deux traits.|110
+Intrinsèque (représentation)|Représentation directe d’une équation, sans dissociation.|125
+Lucarne|Petite ouverture qui ne laisse voir qu’un chiffre.|29
+Magasin, moulin, ordonnateur|Chez Babbage : la mémoire, l’organe de calcul et la commande.|79
+Multiaxial, uniaxial|Se dit d’un totalisateur dont les chiffreurs tournent autour de plusieurs axes, ou d’un seul.|30
+Multiplication directe|Procédé où la machine utilise la table de multiplication, sans additions répétées.|67
+Nomogramme|Image graphique d’une équation, permettant d’en lire les solutions.|102
+Nomomécanique (calcul)|Calcul par échelles liées mécaniquement : règles à calcul, machines algébriques.|20
+Pignon à dents d’inégale longueur|Roue de Leibniz, dont une à neuf dents entrent en prise selon sa position.|45
+Pignon à nombre variable de dents|Roue, comme celle d’Odhner, dont on fait sortir le nombre de dents voulu.|53
+Planimètre|Instrument qui donne l’aire d’une figure dont on suit le contour.|95
+Reporteur|Mécanisme qui transmet la retenue d’un chiffreur au suivant.|30
+Stéréotypie|Prise d’empreinte des chiffres dans un métal, pour imprimer une table sans recomposition.|76
+Totalisateur|Ensemble de chiffreurs munis de leurs reporteurs, où se forme le résultat.|29

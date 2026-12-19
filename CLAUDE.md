@@ -1,12 +1,14 @@
-# Reprise — Le Calcul simplifié, état v0.12.0
+# Reprise — Le Calcul simplifié, état v0.13.0
 
-Le texte est complet. Partir de `Calcul_simplifie_1928_v0.12.0.epub`, ou du dépôt Git.
+Le texte est complet. Partir de `Calcul_simplifie_1928_v0.13.0.epub`, ou du dépôt Git.
 - `sources/` : transcription, fiches, index, chronologie, note éditoriale, figures retenues.
 - `scripts/construire.py RACINE` : reconstruit l'EPUB à partir de l'étiquette Git `base-v0.11.3`. Ne pas modifier `epub/` à la main : modifier `sources/` ou les scripts.
 - `scripts/valider.py ANCIEN NOUVEAU CAPTURES` : tous les contrôles.
-- Minimums à conserver : 69 figures, 330 notes, 22 encarts, 208 repères.
+- `scripts/mesurer_abaques.py`, `scripts/dessiner_abaques.py` : abaques recalculés (SVG et PNG dans `sources/abaques/`).
+- Textes critiques : `sources/preface.txt`, `postface.txt`, `glossaire.txt`, `abaques.txt`, `sources.txt`. Toute affirmation moderne doit avoir une source.
+- Minimums à conserver : 74 figures (69 du livre), 330 notes, 22 encarts, 208 repères.
 
-Reste à faire : collation image par image des p. 1 à 181 ; test KOReader ; photographies encore sombres.
+Reste à faire : notices biographiques ; ateliers (bâtons de Néper, programmes) ; analyse des citations ; collation image par image des p. 1 à 181 ; test KOReader ; photographies encore sombres.
 Figures rejetées avec la division par le fond : 1, 3, 23, 39, 41, 44, 48, 57, 59. Ne pas répéter sans nouvelle approche.
 
 ## Instructions d'origine (v0.11.3)

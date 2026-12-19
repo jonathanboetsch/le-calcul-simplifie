@@ -1,0 +1,24 @@
+<h1 id="preface">Préface de l’édition numérique</h1>
+<p class="ouverture">En 1893, un ingénieur de trente et un ans donne au Conservatoire des Arts et Métiers des conférences sur les moyens de calculer sans peine. Trente-cinq ans plus tard, il en publie la troisième version, presque entièrement réécrite. C’est le livre que l’on va lire.</p>
+<h2>L’auteur</h2>
+<p>Maurice d’Ocagne naît à Paris en mars 1862. Entré à l’École polytechnique en 1880, il en sort dans le corps des Ponts et Chaussées. Il enseigne à l’École des Ponts à partir de 1894, occupe la chaire de géométrie de l’École polytechnique à partir de 1912 et entre à l’Académie des sciences en 1922 [[s1]] [[s2]]. Il travaille aussi au nivellement de la France avec Charles Lallemand, dont les abaques hexagonaux sont décrits ici ([[r120|p. 120]]) [[s18]]. Il meurt en septembre 1938.</p>
+<p>Son nom reste attaché à la <em>nomographie</em>, l’art de remplacer une formule par un dessin sur lequel on lit le résultat. Il en est à la fois l’inventeur principal, le théoricien et l’avocat, ce qui se sent dans ces pages : dix des trente-neuf ouvrages du [[x:repertoire-bibliographique.xhtml#repertoire|répertoire]] sont de lui, et la quatrième partie est la plus personnelle du livre.</p>
+<h2>Le livre</h2>
+<p>D’Ocagne ne décrit pas des curiosités. Il cherche un ordre. Sa classification ([[r18|p. 18]]) repose sur deux questions : comment les nombres sont-ils inscrits, et par quel lien, dessiné ou mécanique, le résultat est-il obtenu ? Il en tire cinq familles, qui sont les cinq parties du volume.</p>
+<ul>
+<li><strong>Calcul mécanique</strong> : bâtons, bouliers et machines à chiffres, de Pascal à Torres Quevedo.</li>
+<li><strong>Calcul graphique</strong> : résoudre à la règle et à l’équerre.</li>
+<li><strong>Calcul graphomécanique</strong> : mesurer une aire ou tracer une intégrale avec un instrument.</li>
+<li><strong>Calcul nomographique</strong> : lire sur un abaque.</li>
+<li><strong>Calcul nomomécanique</strong> : règles à calcul et machines algébriques.</li>
+</ul>
+<p>Plus de cinq cents noms sont cités. Beaucoup ne le sont qu’une fois : c’est un livre de mémoire autant qu’un manuel.</p>
+<h2>Par où commencer</h2>
+<ul>
+<li><strong>Pour les machines</strong> : le schéma général ([[r29|p. 29]]), puis les figures [[x:ch007.xhtml#fig7|7]] à [[x:p1-calcul-mecanique-p074-083.xhtml#fig27|27]]. Le [[x:glossaire.xhtml#glossaire|glossaire]] explique les mots forgés par l’auteur.</li>
+<li><strong>Pour les abaques</strong> : la quatrième partie ([[r102|p. 102]]), avec les [[x:abaques-recalcules.xhtml#abaques-recalcules|abaques recalculés]] à portée de main.</li>
+<li><strong>Pour l’histoire</strong> : les machines de Babbage et de Torres Quevedo ([[r78|p. 78]] à [[r81|81]]), la note sur les logarithmes ([[r187|p. 187]]), puis la [[x:postface.xhtml#postface|postface]].</li>
+<li><strong>Pour le plaisir</strong> : les calculateurs prodiges ([[r3|p. 3]]) et les perruquiers de Prony ([[r190|p. 190]]).</li>
+</ul>
+<p>Les pages marquées « éditeur numérique » sont modernes. Le reste est de d’Ocagne, fautes d’impression comprises. Cette préface présente le livre ; la postface en discute les idées et gagne à être lue après.</p>
+<p class="signature">L’éditeur numérique, décembre 2026. Texte rédigé avec l’aide d’une intelligence artificielle, à partir du livre et des sources indiquées.</p>

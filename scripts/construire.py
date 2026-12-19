@@ -12,9 +12,9 @@ DOC='''<?xml version='1.0' encoding='UTF-8'?>
 def typo(s):
     """espaces insécables, hors balises (texte source saisi avec des espaces simples)"""
     def t(x):
-        x=re.sub(r' ([;!?])',NN+r'\1',x); x=re.sub(r' :',NB+':',x); x=x.replace('« ','«'+NB).replace(' »',NB+'»')
+        x=re.sub(r' ([;!?%])',NN+r'\1',x); x=re.sub(r' :',NB+':',x); x=x.replace('« ','«'+NB).replace(' »',NB+'»')
         x=re.sub(r'(?<=\d) (?=\d{3}(?!\d))',NB,x); x=re.sub(r'\b(p\.|t\.|n°|an|M\.|vol\.|fasc\.|fig\.|Fig\.|page|figure|pages|rang|Pas|base|Ph\.) (?=[\dIVXA-Z<])',r'\1'+NB,x)
-        x=re.sub(r'(?<=[^ ]) ([=+×−]) ',NB+r'\1 ',x); return x
+        x=re.sub(r'(?:^|(?<=[^ ])) ([=+×−≈]) ',NB+r'\1 ',x); x=re.sub(r'([=≈]) (?=[−\d])',r'\1'+NB,x); return x
     return ''.join(p if p.startswith('<') else t(p) for p in re.split(r'(<[^>]+>)',s))
 def ecrire(n,titre,corps): open(f'{TX}/{n}.xhtml','w').write(DOC%(titre,corps))
 def saut(p,extra=''): return f'<span epub:type="pagebreak" role="doc-pagebreak" id="page-{p}" class="folio marge-pdf" title="{p}" aria-label="Page imprimée {p}, page PDF {p+20}{extra}">{p+20}</span>'

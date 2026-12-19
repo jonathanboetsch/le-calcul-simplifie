@@ -1,6 +1,6 @@
 # exécuté par construire.py : titre, css, images, navigation, manifeste
 import cv2,glob
-VER='0.12.0'
+VER='0.13.0'
 maj('title_page',lambda s:re.sub(r'<h1 class="title">.*?</div>','''<h1 class="title">Le Calcul simplifié<br/>par les procédés mécaniques et graphiques</h1>
   <p class="subtitle">Esquisse générale comprenant :</p><p class="subtitle">Calcul mécanique. — Calcul graphique.<br/>Calcul graphomécanique.<br/>Calcul nomographique. — Calcul nomomécanique.</p>
   <p class="subtitle">par</p><p class="author"><strong>Maurice d’Ocagne</strong></p><p class="subtitle">Membre de l’Institut<br/>Professeur à l’École Polytechnique</p>
@@ -23,10 +23,40 @@ a.bib { text-decoration:none; }
 .fin { text-align:center; text-indent:0; margin:2em 0; }
 .notes h3 { text-align:left; }
 aside.fiche ul { margin:.5em 0; padding-left:1.2em; }
+.renvoi-ed { text-indent:0; text-align:center; font-size:.82em; margin:-.6em 0 1.2em; }
+.editeur ul { padding-left:1.2em; } .editeur li { margin:.35em 0; } .editeur h2 + p { text-indent:0; }
+.editeur table { margin:1em auto; border-collapse:collapse; font-size:.9em; } .editeur th, .editeur td { border-bottom:1px solid; padding:.3em .4em; text-align:left; }
+.editeur figure img { width:100%; }
+.editeur dt { margin-top:.8em; font-weight:bold; } .editeur dd { margin:.1em 0 0 1.2em; } dfn { font-style:normal; }
+.signature { text-indent:0; font-size:.88em; font-style:italic; margin-top:1.5em; }
+.sources { font-size:.88em; padding-left:1.8em; overflow-wrap:anywhere; }
 #fig-68 img { width:80%; } #fig-69 img { width:65%; }
 ''')
+# ---------- v0.13 : appareil critique ----------
+def ext(t):
+    t=re.sub(r'\[\[x:(.*?)\|(.*?)\]\]',r'<a href="\1">\2</a>',t)
+    pre=lambda m:f'{NB}<a class="src" href="postface.xhtml#src-{m[1]}" aria-label="Source {m[1]}"><sup>[{m[1]}]</sup></a>'
+    return re.sub(r' \[\[s(\d+)\]\]',pre,t)
+def texte(n): return jetons(ext(typo(open(f'{SRC}/{n}.txt').read())))
+SOURCES='<ol class="sources">'+''.join(f'<li id="src-{k}">{typo(v)}</li>' for k,v in (l.rstrip('\n').split('|',1) for l in open(SRC+'/sources.txt')))+'</ol>'
+ecrire('preface','Préface de l’édition numérique','<section epub:type="preface" class="editeur">'+texte('preface')+'</section>')
+f_=TX+'/preface.xhtml'; t_=open(f_).read().replace('epub:type="backmatter"','epub:type="frontmatter"'); open(f_,'w').write(t_)
+ecrire('postface','Postface','<section epub:type="afterword" class="editeur">'+texte('postface').replace('[[SOURCES]]',SOURCES)+'</section>')
+ecrire('abaques-recalcules','Abaques recalculés','<section class="editeur">'+texte('abaques')+'</section>')
+G=[l.rstrip('\n').split('|') for l in open(SRC+'/glossaire.txt')]
+idg=lambda t:'g-'+re.sub('[^a-z0-9]+','-',''.join(c for c in unicodedata.normalize('NFD',t.lower()) if not unicodedata.combining(c))).strip('-')
+ecrire('glossaire','Glossaire','<section epub:type="glossary" id="glossaire" class="editeur"><h1>Glossaire</h1><p class="ouverture">Les mots forgés ou précisés par d’Ocagne, expliqués en termes simples par l’éditeur numérique. Le lien mène à la page où l’auteur définit ou emploie le mot.</p><dl>'+''.join(f'<dt id="{idg(t)}"><dfn>{t}</dfn></dt><dd>{typo(d)} <a href="{ancre(p)}">P.{NB}{p}</a>.</dd>' for t,d,p in G)+'</dl></section>')
+maj('ch007',lambda s:s.replace('mutiaxial','muliaxial'))
+for k in (35,37,48):
+    def aj(s,k=k):
+        i=s.index(f'id="fig{k}"'); j=s.index('</figure>',i)+9
+        return s[:j]+f'\n<p class="renvoi-ed">Éditeur numérique{NB}: <a href="abaques-recalcules.xhtml#recalcul-{k}">figure recalculée et exemples</a>.</p>'+s[j:]
+    maj('p4-calcul-nomographique',aj)
+maj('p1-calcul-mecanique-p074-083',lambda s:re.sub(r'(<aside[^>]*id="fiche-babbage".*?)(</aside>)',lambda m:m[1]+f'<p>D’Ocagne croit toutes les pièces fabriquées{NN}; en réalité, seule une portion d’essai a été assemblée. Voir la <a href="postface.xhtml#postface">postface</a>.</p>'+m[2],s,count=1,flags=re.S))
 # images : restaurations retenues, puis attributs width/height au bon rapport
 for f in glob.glob(SRC+'/figures/*.png'): shutil.copy(f,E+'/media/')
+ABQ=['abaque35','abaque37','abaque37bis','abaque48','superposition48']
+for k in ABQ: shutil.copy(f'{SRC}/abaques/{k}.png',E+'/media/')
 shutil.copy(SRC+'/cover.jpg',E+'/media/cover.jpg')
 for f in glob.glob(TX+'/*.xhtml'):
     s=open(f).read()
@@ -48,16 +78,25 @@ n=n.replace(a,a+'<li><a href="text/chronologie.xhtml">Chronologie</a></li>')
 i=n.index('id="page-list"'); j=n.index('</ol>',i)
 n=n[:j]+''.join(f'<li><a href="text/{FICH[p]}.xhtml#page-{p}">{p}</a></li>' for p in sorted(FICH))+n[j:]
 n=n.replace('<a href="#toc" epub:type="toc">Table des matières</a>\n    </li>','<a href="#toc" epub:type="toc">Table des matières</a>\n    </li>\n    <li><a href="text/repertoire-bibliographique.xhtml" epub:type="bibliography">Répertoire bibliographique</a></li>\n    <li><a href="text/index-noms.xhtml" epub:type="index">Index des noms cités</a></li>')
+a='<li id="toc-li-1">'; assert a in n
+n=n.replace(a,'<li><a href="text/preface.xhtml">Préface de l’édition numérique</a></li>'+a,1)
+a='<li><span>Outils de lecture de l’éditeur</span><ol>'; assert a in n
+n=n.replace(a,'<li><a href="text/postface.xhtml">Postface. 1928, à la veille de l’ordinateur</a></li><li><a href="text/abaques-recalcules.xhtml">Abaques recalculés</a></li>'+a+'<li><a href="text/glossaire.xhtml">Glossaire</a></li>')
 open(E+'/nav.xhtml','w').write(n)
 c=open(E+'/toc.ncx').read(); NP=lambda x:f'<navPoint id="{x[0]}"><navLabel><text>{x[2]}</text></navLabel><content src="text/{x[0]}.xhtml#{x[1]}"/></navPoint>'
 m=re.search(r'<navPoint id="[^"]+"><navLabel><text>I. — Machine arithmétique de Tchebichef</text></navLabel><content [^>]*/></navPoint>',c); assert m
 c=c.replace(m[0]+'</navPoint>',m[0]+''.join(map(NP,NEUF))+'</navPoint>'+''.join(map(NP,FINL)))
 m=re.search(r'<navPoint id="index-parcours">.*?</navPoint>',c); c=c.replace(m[0],m[0]+'<navPoint id="chronologie"><navLabel><text>Chronologie</text></navLabel><content src="text/chronologie.xhtml"/></navPoint>')
+NQ=lambda i,t:f'<navPoint id="np-{i}"><navLabel><text>{t}</text></navLabel><content src="text/{i}.xhtml"/></navPoint>'
+m=re.search(r'<navMap>\s*',c); c=c[:m.end()]+NQ('preface','Préface de l’édition numérique')+c[m.end():]
+i=c.index('<navPoint',c.index('table-matieres-1928.xhtml')); c=c[:i]+NQ('postface','Postface. 1928, à la veille de l’ordinateur')+NQ('abaques-recalcules','Abaques recalculés')+NQ('glossaire','Glossaire')+c[i:]
 assert 'index-noms' in c; open(E+'/toc.ncx','w').write(c)
 # manifeste et épine
-o=open(E+'/content.opf').read(); ids=[x[0] for x in NEUF+FINL]+['chronologie']
-o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in ids)+''.join(f'<item id="fig{k}_png" href="media/fig{k}.png" media-type="image/png"/>' for k in(67,68,69))+'</manifest>')
+o=open(E+'/content.opf').read(); ids=[x[0] for x in NEUF+FINL]+['chronologie']; EDI=['preface','postface','abaques-recalcules','glossaire']
+o=o.replace('</manifest>',''.join(f'<item id="{i}" href="text/{i}.xhtml" media-type="application/xhtml+xml"/>' for i in ids+EDI)+''.join(f'<item id="{k}_png" href="media/{k}.png" media-type="image/png"/>' for k in ABQ)+''.join(f'<item id="fig{k}_png" href="media/fig{k}.png" media-type="image/png"/>' for k in(67,68,69))+'</manifest>')
 o=o.replace('<itemref idref="annexe1"/>','<itemref idref="annexe1"/>'+''.join(f'<itemref idref="{i}"/>' for i in ids[:-1])).replace('<itemref idref="index-parcours"/>','<itemref idref="index-parcours"/><itemref idref="chronologie"/>')
+o=o.replace('<itemref idref="ch001_xhtml"/>','<itemref idref="preface"/><itemref idref="ch001_xhtml"/>').replace('<itemref idref="table-matieres-1928"/>','<itemref idref="table-matieres-1928"/><itemref idref="postface"/><itemref idref="abaques-recalcules"/><itemref idref="glossaire"/>')
+assert o.count('idref="glossaire"')==1
 o=re.sub(r'(dcterms:modified">)[^<]+',r'\g<1>'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),o)
 o=o.replace('</metadata>',f'<opf:meta property="schema:version">{VER}</opf:meta></metadata>')
 open(E+'/content.opf','w').write(o)
