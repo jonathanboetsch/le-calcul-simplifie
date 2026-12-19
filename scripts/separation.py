@@ -96,7 +96,7 @@ def un(a,b):
     o,k=re.subn(a,b,o,flags=re.S); assert k==1,(a,k)
 un(r'<dc:publisher>.*?</dc:publisher>','<dc:publisher>Jonathan Boetsch</dc:publisher><dc:contributor id="editeur-num">Jonathan Boetsch</dc:contributor><meta refines="#editeur-num" property="role" scheme="marc:relators">edt</meta>')
 un(r'<dc:date id="epub-date">.*?</dc:date>','<dc:date id="epub-date">2026-12-19</dc:date>')
-un(r'<dc:rights>.*?</dc:rights>','<dc:rights>Texte de Maurice d’Ocagne (1862-1938) : domaine public en France. Images du livre : source gallica.bnf.fr / Bibliothèque nationale de France, réutilisation commerciale soumise à licence. Ajouts modernes : Jonathan Boetsch, 2026, rédigés avec l’aide d’une intelligence artificielle.</dc:rights>')
+un(r'<dc:rights>.*?</dc:rights>','<dc:rights>Texte de Maurice d’Ocagne (1862-1938) : domaine public en France. Reproductions historiques : source gallica.bnf.fr / Bibliothèque nationale de France, conditions Gallica. Contributions modernes originales : Jonathan Boetsch, 2026, CC BY-SA 4.0 ; scripts originaux : MIT ; métadonnées bibliographiques originales : CC0 1.0, dans la mesure des droits détenus. Contenus de tiers exclus.</dc:rights>')
 un(r'<dc:source>.*?</dc:source>','<dc:source>Maurice d’Ocagne, Le Calcul simplifié, 3e édition, Paris, Gauthier-Villars et Cie, 1928. Source gallica.bnf.fr / Bibliothèque nationale de France.</dc:source>')
 un(r'</manifest>','<item id="mentions" href="text/mentions.xhtml" media-type="application/xhtml+xml"/></manifest>')
 un(r'<itemref idref="preface"/>','<itemref idref="mentions"/><itemref idref="preface"/>')

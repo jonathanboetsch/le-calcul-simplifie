@@ -4,7 +4,7 @@
 
 [English](README.en.md) · [Téléchargements](../../releases) · [Contribuer](CONTRIBUTING.md) · [Citation](CITATION.cff) · [Droits](DROITS.md)
 
-> La version de référence est la **v0.17.0** (19 décembre 2026). Le texte de l’ouvrage est complet ; la collation exhaustive reste ouverte. L’édition et ses outils sont conservés sans refonte.
+> La version de référence est la **v0.17.1** (19 décembre 2026), révision des mentions de licence de la v0.17.0. Le texte de l’ouvrage est complet ; la collation exhaustive reste ouverte. L’édition et ses outils sont conservés sans refonte.
 
 ![Couverture de l’édition numérique](sources/cover.jpg)
 
@@ -12,7 +12,7 @@
 
 *Le Calcul simplifié par les procédés mécaniques et graphiques*, de Maurice d’Ocagne (1862–1938), troisième édition, Paris, Gauthier-Villars et Cie, 1928, présente le calcul mécanique, graphique, graphomécanique, nomographique et nomomécanique.
 
-L’EPUB v0.17.0 est destiné à être téléchargeable gratuitement depuis les [Releases](../../releases), dès que la publication aura été effectuée. Il est également fourni à la racine de l’archive de préparation du dépôt. Ouvrez-le avec votre lecteur EPUB habituel (par exemple KOReader ou Calibre). Aucun outil de développement n’est nécessaire.
+L’EPUB v0.17.1 est destiné à être téléchargeable gratuitement depuis les [Releases](../../releases), dès que la publication aura été effectuée. Il est également fourni, avec la v0.17.0 historique inchangée, à la racine de l’archive de préparation du dépôt. Ouvrez-le avec votre lecteur EPUB habituel (par exemple KOReader ou Calibre). Aucun outil de développement n’est nécessaire.
 
 Cette édition comprend :
 
@@ -46,7 +46,7 @@ L’historique Git et ses étiquettes, en particulier `base-v0.11.3` et `v0.17.0
 
 ## Citation
 
-> D’Ocagne, Maurice (1928). *Le Calcul simplifié par les procédés mécaniques et graphiques*, 3e éd., Paris, Gauthier-Villars et Cie. Édition numérique annotée établie par Jonathan Boetsch (2026), v0.17.0.
+> D’Ocagne, Maurice (1928). *Le Calcul simplifié par les procédés mécaniques et graphiques*, 3e éd., Paris, Gauthier-Villars et Cie. Édition numérique annotée établie par Jonathan Boetsch (2026), v0.17.1.
 
 Le fichier [CITATION.cff](CITATION.cff) fournit les métadonnées bibliographiques. DOI et ISBN ne sont pas encore attribués dans ce dépôt.
 
@@ -54,7 +54,7 @@ Le fichier [CITATION.cff](CITATION.cff) fournit les métadonnées bibliographiqu
 
 Source gallica.bnf.fr / Bibliothèque nationale de France.
 
-Le projet conserve les [mentions originales de l’édition numérique](sources/mentions.txt). La mise à disposition publique n’équivaut pas à une licence libre pour tous les fichiers. Les différents statuts et les choix restant à confirmer sont décrits dans [DROITS.md](DROITS.md).
+Les [mentions de l’édition numérique](sources/mentions.txt) distinguent le texte historique, les reproductions Gallica, les contributions modernes sous CC BY-SA 4.0, les scripts originaux sous MIT et les métadonnées bibliographiques originales sous CC0 1.0, dans la mesure des droits détenus. Voir [LICENSE.md](LICENSE.md) et [DROITS.md](DROITS.md).
 
 L’édition a été réalisée avec l’aide de ChatGPT (OpenAI) et Claude (Anthropic), sous la direction de Jonathan Boetsch. Des erreurs peuvent subsister ; les ajouts modernes doivent rester identifiables et sourcés.
 

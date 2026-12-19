@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Boetsch
     given-names: Jonathan
-version: "0.17.0"
+version: "0.17.1"
 date-released: "2026-12-19"
 keywords:
   - histoire des mathématiques
@@ -24,4 +24,4 @@ preferred-citation:
       given-names: Jonathan
   year: 2026
   publisher: "Jonathan Boetsch"
-  edition: "Édition numérique annotée d’après la troisième édition (1928), v0.17.0"
+  edition: "Édition numérique annotée d’après la troisième édition (1928), v0.17.1"

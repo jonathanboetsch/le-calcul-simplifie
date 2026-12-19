@@ -1,6 +1,6 @@
 # Construire et vérifier l’édition
 
-La version publiée de référence est l’EPUB fourni, non une reconstruction réalisée pour cette préparation. Le contenu de `epub/` correspond exactement à ses entrées. Le fichier livré est ignoré par Git selon le `.gitignore` historique ; il doit être joint aux Releases.
+La version de référence est l’EPUB v0.17.1 fourni, obtenu par mise à jour ciblée des mentions et métadonnées de la v0.17.0, non une reconstruction complète. Le contenu de `epub/` correspond exactement à ses entrées. Le fichier livré est ignoré par Git selon le `.gitignore` historique ; il doit être joint aux Releases.
 
 ## Construction existante (à partir du dépôt Git)
 
@@ -14,7 +14,7 @@ Exemple à lancer dans un clone de test Linux, après installation des dépendan
 python3 scripts/construire.py "$PWD"
 ```
 
-Le script produit `Calcul_simplifie_1928_v0.17.0.epub`. Il renseigne l’horodatage de modification et les entrées ZIP : une reconstruction n’est pas nécessairement identique octet pour octet. Comparer les contenus avant adoption.
+Le script produit `Calcul_simplifie_1928_v0.17.1.epub`. Il renseigne l’horodatage de modification et les entrées ZIP : une reconstruction n’est pas nécessairement identique octet pour octet. Comparer les contenus avant adoption.
 
 Validation complète prévue par le projet (remplacer les chemins) :
 

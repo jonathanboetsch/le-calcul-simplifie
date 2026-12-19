@@ -55,3 +55,7 @@ Le PDF original, les scripts du précédent environnement et les éventuels trav
 
 ## v0.17.0
 - Choix de l utilisateur : ne pas éclaircir les photographies. Mentions : `sources/mentions.txt`. Couverture : `scripts/couverture.py`.
+
+## v0.17.1 — mentions de licence uniquement
+- Licences différenciées : voir LICENSE.md. Texte historique, reproductions Gallica et contenus de tiers exclus.
+- `sources/mentions.txt`, VER et dc:rights mis à jour ; aucune autre intervention éditoriale.
