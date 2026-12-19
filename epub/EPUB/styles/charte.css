@@ -46,5 +46,7 @@ aside.fiche .fiche-titre { font-size:1.05em; margin:0 0 .5em; }
 
 /* page de séparation */
 .seuil { text-align:center; margin-top:2em; }
+.seuil p.fin-livre, .seuil > p { text-indent:0; margin:.2em 0; }
+.seuil p.ornement { margin:1em 0; }
 .seuil h1 { color:#b85c43; border-top:1px solid #b85c43; border-bottom:1px solid #b85c43; font-size:1.4em; padding:.9em 0; margin:1.3em 0; }
 .seuil .ajout { text-align:left; margin-top:1.6em; }
