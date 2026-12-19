@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Pour citer cette édition numérique, utilisez la référence bibliographique suggérée ci-dessous."
+title: "Le Calcul simplifié par les procédés mécaniques et graphiques — édition numérique annotée"
+type: dataset
+authors:
+  - family-names: Boetsch
+    given-names: Jonathan
+version: "0.17.0"
+date-released: "2026-12-19"
+keywords:
+  - histoire des mathématiques
+  - calcul mécanique
+  - nomographie
+  - édition numérique
+  - instruments de calcul
+preferred-citation:
+  type: book
+  title: "Le Calcul simplifié par les procédés mécaniques et graphiques"
+  authors:
+    - family-names: "d’Ocagne"
+      given-names: Maurice
+  editors:
+    - family-names: Boetsch
+      given-names: Jonathan
+  year: 2026
+  publisher: "Jonathan Boetsch"
+  edition: "Édition numérique annotée d’après la troisième édition (1928), v0.17.0"
