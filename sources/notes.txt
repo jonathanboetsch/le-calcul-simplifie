@@ -1,0 +1,14 @@
+182-1|On rappelle que le mode de description ici donné est emprunté au colonel du génie Bertrand.
+187-1|C’est au colonel du Génie Bertrand que nous devons les indications qui nous ont servi à rédiger cette note.
+187-2|<em>Traité de l’arénaire</em> (Œuvres complètes, traduites par Peyrard, p. 360).
+188-1|<em xml:lang="la" lang="la">Mirifici logarithmorum canonis descriptio</em> (Édimbourg, 1614). L’ouvrage, in-4°, de 56 pages de texte et 90 pages de tables, est dédié au prince de Galles, qui devait être un jour l’infortuné Charles I<sup>er</sup>. Il se termine par cette phrase : « <span xml:lang="la" lang="la">Interim hoc brevi opusculo fruamini. Deoque opifici summo omniumque bonorum opitulatori laudem summam et gloriam tribuite.</span> » (En recueillant les fruits de ce petit ouvrage, payez un tribut de gloire et de reconnaissance à Dieu, souverain auteur et dispensateur de tous les biens.)
+188-2|<em xml:lang="la" lang="la">Arithmetica logarithmica</em> (Londres, 1624).
+188-3|<em xml:lang="la" lang="la">Trigonometria britannica</em> (Gouda, 1628).
+188-4|<em xml:lang="la" lang="la">Arithmerica logarithmica</em>, 2<sup>e</sup> éd. (Gouda, 1628).
+188-5|Y compris les Chinois dont certaines tables, données par eux comme remontant à l’antiquité la plus reculée, présentent les fautes caractéristiques de celles de Vlacq, qui ne peuvent laisser aucun doute sur leur origine. Le <em xml:lang="la" lang="la">Thesaurus</em> de Vega (1794) est aussi une copie de Vlacq.
+189-1|On ne peut citer que comme de pures curiosités scientifiques les tours de force de divers calculateurs passionnés qui se sont efforcés d’obtenir les logarithmes avec un nombre formidable de décimales : Wolfram avec 48, Sharp avec 61 !
+189-2|<em>Voir</em> la notice de Prony sur ses tables dans les <em>Mémoires de l’Institut</em> (Sciences math. et phys.), t. V, fructidor an <span class="pc">xii</span> (1804), p. 49
+190-1|On raconte que la plupart de ces calculateurs du dernier ordre étaient des perruquiers que le changement alors survenu dans la mode de la coiffure avait mis sur le pavé.
+190-2|<em>Tables de logarithmes à 27 décimales pour les calculs de précision</em> (Paris, Imprimerie impériale, 1867). Gardiner avait déjà donné, pour les calculs de précision, des tables à 20 décimales. Des tables analogues, à 12 décimales, fondées sur un autre principe, ont été publiées en 1877, à Bruxelles, par M. Namur, avec une intéressante introduction théorique de M. P. Mansion.
+190-3|<em>Tableau métrique de logarithmes</em>, par C. Dumesnil (Paris, Hachette, 1894). Le même auteur a donné, en 1900, une <em>règle universelle</em> en spirale. On peut en rapprocher le <em>graphique-calculateur</em> de H. Guidoux.
+191-1|On rappelle que, pour les ouvrages ayant eu plusieurs éditions, les références du texte renvoient à la dernière.

@@ -1,0 +1,47 @@
+1617|Néper publie la Rhabdologie et ses bâtons à multiplier.|7|M
+1642|Machine de Blaise Pascal.|34|M
+1663|Additionneur de Sir Samuel Moreland.|36|M
+1668|Gaspard Schott propose de remplacer les bâtons par des cylindres.|8|M
+1671|Leibniz imagine le pignon à dents d’inégale longueur.|45|M
+1671|Seth Partridge imagine la règle à coulisse.|147|L
+1694|Premier des deux modèles construits par Leibniz ; le second est de 1706.|46|M
+1709|Poleni conçoit un pignon à nombre variable de dents.|54|M
+1720|Appareil de Caze, conservé aux Arts et Métiers.|23|M
+1727|Appareil à disques décagonaux de Leupold.|9|M
+1727|Cercle à calcul de Clairaut.|156|L
+1761|J.-A. von Segner donne une construction graphique des polynomes.|88|G
+1774|Machine de Hahn.|46|M
+1775|Machine de Lord Mahon, comte de Stanhope ; une seconde suit en 1777.|46|M
+1786|J. H. Müller conçoit l’idée d’une machine à différences.|74|M
+1797|Pouchet publie l’Arithmétique linéaire, premier essai systématique de tables graphiques à double entrée.|104|N
+1810|Bérard fonde un appareil à résoudre les équations sur l’équilibre statique.|167|A
+1812|Babbage retrouve l’idée de la machine à différences.|74|M
+1815|Jomard introduit en France une règle des frères Jones.|149|L
+1820|Thomas, de Colmar, crée son arithmomètre.|47|M
+1827|Hoppikofer imagine un planimètre.|95|I
+1836|Coriolis donne l’idée première de l’intégraphe.|98|I
+1841|Additionneur et machine circulaire du D<sup>r</sup> Roth.|36|M
+1843|Lalanne formule le principe de l’anamorphose.|107|N
+1847|Appareil de Kummer.|24|M
+1849|Arithmaurel de Maurel.|51|M
+1851|Cylindre à calcul de Mannheim.|155|L
+1854|Amsler découvre le principe du planimètre polaire.|95|I
+1855|La machine Scheutz est présentée à l’Exposition universelle de Paris.|76|M
+1860|À partir de cette date, Culmann développe à Zurich l’enseignement de la statique graphique.|90|G
+1861|Zmurko reprend l’idée de l’intégraphe.|98|I
+1871|Machine américaine de Grant.|60|M
+1872|Barbour brevète un projet de multiplication directe.|67|M
+1875|Vers cette date, roue d’Odhner.|55|M
+1878|Règle hélicoïdale de Georges Fuller.|145|L
+1878|Machine à multiplication directe de Ramon Verea.|68|M
+1882|Machine à mouvement continu de Tchebichef.|51|M
+1884|D’Ocagne introduit les points cotés dans les représentations graphiques.|107|N
+1884|Massau énonce l’anamorphose dans toute sa généralité.|107|N
+1885|Présentation des réglettes de Genaille.|10|M
+1885|Abaques hexagonaux de Lallemand.|108|N
+1887|Comptometer de Felt et Tarrant.|41|M
+1889|Machine de Léon Bollée à l’Exposition universelle.|67|M
+1891|D’Ocagne publie sa première théorie générale des abaques.|109|N
+1893|Principe des nomogrammes à systèmes cotés mobiles.|137|N
+1895|Modèle de démonstration de la machine algébrique de Torres Quevedo.|164|A
+1899|Traité de nomographie.|109|N

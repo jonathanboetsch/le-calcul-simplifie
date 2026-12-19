@@ -1,0 +1,36 @@
+#scheutz-calcul|E|La figure 67 mise en nombres
+<p>Prenons les valeurs que porte la <a href="#fig-67">figure 67</a>. Chaque tour comporte deux demi-courses des tiges ; les nombres modifiés sont en gras.</p>
+<table><thead><tr><th></th><th><em>u</em></th><th>Δ<em>u</em></th><th>Δ<sup>2</sup><em>u</em></th><th>Δ<sup>3</sup><em>u</em></th><th>Δ<sup>4</sup><em>u</em></th></tr></thead><tbody>
+<tr><td>Départ</td><td>4</td><td>7</td><td>6</td><td>3</td><td>2</td></tr>
+<tr><td>Aller</td><td>4</td><td><strong>13</strong></td><td>6</td><td><strong>5</strong></td><td>2</td></tr>
+<tr><td>Retour</td><td><strong>17</strong></td><td>13</td><td><strong>11</strong></td><td>5</td><td>2</td></tr>
+<tr><td>Aller</td><td>17</td><td><strong>24</strong></td><td>11</td><td><strong>7</strong></td><td>2</td></tr>
+<tr><td>Retour</td><td><strong>41</strong></td><td>24</td><td><strong>18</strong></td><td>7</td><td>2</td></tr></tbody></table>
+<p>À l’aller, les différences impaires reçoivent leur voisine de droite (3 + 2 = 5 ; 7 + 6 = 13) ; au retour, ce sont les paires (6 + 5 = 11 ; 4 + 13 = 17). Les deux additions d’une même demi-course portent sur des nombres distincts : elles peuvent donc se faire en même temps. C’est l’intérêt du groupe (1), dont les indices sont décalés.</p>
+<p>La quatrième différence est ici supposée constante. Le résultat 13, supérieur à 9, montre pourquoi une machine à roues de dix dents exige le report des retenues évoqué au n° 6.</p>
+#critique-scheutz|C|Des indices mal imprimés
+<p>Les leçons du livre sont conservées. Pour suivre le raisonnement, il faut lire :</p>
+<ul><li>p. 183, deuxième série d’additions : Δ<sup>2</sup><em>u</em><sub>2</sub> = Δ<sup>2</sup><em>u</em><sub>1</sub> + Δ<sup>3</sup><em>u</em><sub>1</sub> (imprimé « Δ<em>u</em><sup>2</sup> <em>u</em><sub>1</sub> ») ;</li>
+<li>p. 184 : crémaillère C<sub>4</sub>, dont l’indice n’est pas venu à l’impression ;</li>
+<li>p. 185 : parmi les différences impaires, Δ<sup>3</sup><em>u</em><sub>0</sub> et non Δ<sup>4</sup><em>u</em><sub>0</sub> ;</li>
+<li>p. 186 : l’additionneur 12 est armé sur un trajet Δ<sup>2</sup><em>u</em><sub>1</sub>, et la crémaillère C<sub>1</sub> marque Δ<em>u</em><sub>1</sub> + Δ<sup>2</sup><em>u</em><sub>1</sub> = Δ<em>u</em><sub>2</sub> (imprimé « Δ<sup>3</sup><em>u</em><sub>1</sub> ») ;</li>
+<li>p. 186 : <em>u</em><sub>2</sub> accru de Δ<em>u</em><sub>2</sub> (imprimé « Δ<em>u</em><sup>2</sup> ») devient <em>u</em><sub>3</sub>.</li></ul>
+<p>Les valeurs de la figure 67 confirment ces lectures : 7 + 6 = 13, puis 4 + 13 = 17.</p>
+#derive|E|Pourquoi ne garder que sept chiffres sur quinze
+<p>Supposons la quatrième différence fausse d’une unité du dernier rang, toujours dans le même sens. Après <em>n</em> pas, l’erreur sur <em>u</em> vaut <em>n</em>(<em>n</em> − 1)(<em>n</em> − 2)(<em>n</em> − 3)/24 unités.</p>
+<table><thead><tr><th>Pas</th><th>Erreur (unités du 15<sup>e</sup> chiffre)</th></tr></thead><tbody><tr><td>10</td><td>210</td></tr><tr><td>50</td><td>230 300</td></tr><tr><td>100</td><td>3 921 225</td></tr><tr><td>200</td><td>64 684 950</td></tr></tbody></table>
+<p>Les huit chiffres non stéréotypés servent de réserve : 10<sup>8</sup> unités ne sont dépassées, dans cet exemple, qu’après plus de 220 pas. C’est un cas d’école ; l’erreur réelle dépend de la fonction et de l’intervalle choisi. Le même phénomène de propagation se rencontre dans tout calcul par récurrence sur ordinateur.</p>
+#progressions|E|Multiplier en additionnant des rangs
+<table><thead><tr><th>Rang</th><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td></tr></thead><tbody><tr><th>Terme</th><td>1</td><td>2</td><td>4</td><td>8</td><td>16</td><td>32</td><td>64</td><td>128</td><td>256</td></tr></tbody></table>
+<p>Pour multiplier 8 par 32, on ajoute leurs rangs, 3 + 5 = 8, et on lit le terme de rang 8 : 256. La division se fait par soustraction des rangs.</p>
+<p>La table ne contient que des puissances de 2. Pour y placer 3, il faut un rang intermédiaire, proche de 1,585 : c’est l’interpolation dont parle d’Ocagne, et ce rang est le logarithme de 3 en base 2. Les <a href="p5-calcul-nomomecanique.xhtml#echelles-logarithmiques">échelles logarithmiques</a> portent ces rangs sur une règle.</p>
+#critique-neper|C|Ce qu’étaient les logarithmes de Néper
+<p>Le raisonnement du texte convient aux logarithmes <em>naturels</em>, de base e, souvent appelés « népériens ». Ceux de la table de 1614 étaient différents. En notation moderne, le nombre associé par Néper à <em>x</em> est voisin de</p>
+<p class="formule">10<sup>7</sup> × ln(10<sup>7</sup>/<em>x</em>).</p>
+<p>Il vaut 0 pour <em>x</em> = 10<sup>7</sup> et <em>diminue</em> quand <em>x</em> augmente : multiplier <em>x</em> par 10 le réduit d’environ 23 025 851. L’inconvénient pratique signalé par d’Ocagne demeure.</p>
+<p>Deux précisions de date. Briggs enseignait au Gresham College de Londres lors de ses échanges avec Néper ; la chaire d’Oxford est postérieure. Et la <em xml:lang="la" lang="la">Trigonometria britannica</em>, datée de 1628 dans la note de la page 188, est donnée pour 1633 par les travaux récents. Source : D. Roegel, <a href="https://locomat.loria.fr/napier/napier1619construction.pdf">étude sur la construction de la table de Néper</a> (LOCOMAT).</p>
+#prony|E|Une machine à calculer faite d’équipes
+<p>L’organisation de Prony sépare trois tâches : choisir les formules, préparer les valeurs de départ, puis exécuter en masse des additions. La troisième est exactement celle que les machines à différences mécanisent.</p>
+<ul><li>Formules : les géomètres, comme Legendre.</li><li>Valeurs initiales : première ligne et dernière colonne de chaque page.</li><li>Additions : l’atelier, que remplacerait la <a href="annexe-scheutz.xhtml#note-scheutz">machine Scheutz</a>.</li></ul>
+<p>Babbage connaissait cette entreprise et l’a citée comme exemple de division du travail mental. Voir aussi, dans le corps du livre, les <a href="p1-calcul-mecanique-p074-083.xhtml#machines-differences">machines à différences</a> et la fiche sur <a href="p1-calcul-mecanique-p074-083.xhtml#fiche-babbage">le magasin, le moulin et la commande</a>.</p>
+<p>Le double calcul dans des locaux séparés est un contrôle par redondance : il révèle les fautes indépendantes, mais non une erreur commune aux deux équipes, par exemple dans les valeurs de départ.</p>

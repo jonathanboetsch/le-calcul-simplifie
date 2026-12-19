@@ -1,0 +1,63 @@
+<h2 id="note-scheutz">II. — Note sur la machine à différences Scheutz [[n182-1]].</h2>
+<p><b>1.</b> Soit <em>u</em> une fonction de <em>x</em>, qui, pour les valeurs équidistantes</p>
+<p class="formule"><em>x</em>, <em>x</em> + Δ<em>x</em>, <em>x</em> + 2 Δ<em>x</em>, <em>x</em> + 3 Δ<em>x</em>, <em>x</em> + 4 Δ<em>x</em>,</p>
+<p class="suite">prend des valeurs représentées par</p>
+<p class="formule">[[u0]], [[u1]], [[u2]], [[u3]], [[u4]], ….</p>
+<p>L’excès d’une quelconque de ces valeurs <em>u</em><sub><em>n</em>+1</sub> sur la précédente <em>u</em><sub><em>n</em></sub> étant désigné par Δ<em>u</em><sub><em>n</em></sub>, on aura la série des différences premières</p>
+<p class="formule">[[D1:0]], [[D1:1]], [[D1:2]], [[D1:3]], …,</p>
+<p class="suite">et de la même manière celle des différences secondes</p>
+<p class="formule">[[D2:0]], [[D2:1]] [[D2:2]], …,</p>
+<p class="suite">celle des différences troisièmes</p>
+<p class="formule">[[D3:0]], [[D3:1]], [[D3:2]], …,</p>
+<p class="suite">et celle des différences quatrièmes</p>
+<p class="formule">[[D4:0]], [[D4:1]], …,</p>
+<p class="suite">à laquelle on se bornera ici.</p>
+<p>On sait ([[r76|p. 76]]) de quelle manière, inversement, lorsqu’on connaît par exemple</p>
+<p class="formule">[[u0]], [[D1:0]], [[D2:0]], [[D3:0]],</p>
+<p class="suite">[[p183]] plus la série des différences quatrièmes</p>
+<p class="formule">[[D4:0]], [[D4:1]], …,</p>
+<p class="suite">immédiatement consécutives, on peut obtenir les valeurs de</p>
+<p class="formule">[[u1]], [[D1:1]], [[D2:1]], [[D3:1]].</p>
+<p>On a en effet, par addition,</p>
+<p class="formule">[[D3:1]] = [[D3:0]] + [[D4:0]],<br/>[[D2:1]] = [[D2:0]] + [[D3:0]],<br/>[[D1:1]] = [[D1:0]] + [[D2:0]],<br/>[[u1]] = [[u0]] + [[D1:0]] ;</p>
+<p class="suite">une nouvelle série d’additions permettra de calculer le groupe</p>
+<p class="formule">[[u2]], [[D1:2]], [[D2:2]], [[D3:2]],</p>
+<p class="suite">et ainsi de suite.</p>
+<p>A cette marche qui est habituellement suivie lorsqu’on exécute le calcul à la main [et qui l’a été effectivement dans la confection des tables du Cadastre, sous la direction de Prony ([[r189|p. 189]])], on peut en substituer une autre légèrement différente.</p>
+<p>Partons du groupe</p>
+<p class="formule">(1) [[u2]], [[D1:1]], [[D2:1]], [[D3:0]],</p>
+<p class="suite">auquel nous joindrons comme toujours la série des différences quatrièmes,</p>
+<p class="formule">[[D4:0]], [[D4:1]], [[D4:2]], ….</p>
+<p>On aura par une première série d’additions</p>
+<p class="formule">[[D3:1]] = [[D3:0]] + [[D4:0]],<br/>[[D1:2]] = [[D1:1]] + [[D2:1]],</p>
+<p class="suite">puis par une deuxième série, à l’aide des valeurs ci-dessus,</p>
+<p class="formule">[[D2:2]] = Δ<em>u</em><sup>2</sup> [[u1]] + [[D3:1]],<br/>[[u3]] = [[u2]] + [[D1:2]],</p>
+<p class="suite">et le groupe (1) se trouvera remplacé par le groupe</p>
+<p class="formule">(2) [[u3]], [[D1:2]], [[D2:2]], [[D3:1]],</p>
+<p class="suite">dans lequel tous les indices ont augmenté d’une unité. On pourra donc continuer ainsi indéfiniment. Tel est l’ordre selon lequel procède la machine Scheutz.</p>
+[[FICHE:scheutz-calcul]]
+<p><b>2.</b> On ne cherchera pas ici à exposer le fonctionnement détaillé de cette machine ; l’on n’y parviendrait d’ailleurs qu’à l’aide de nombreuses figures, en raison de la multiplicité des pièces qui se masquent les unes [[p184]] les autres. Mais on cherchera à en donner une idée assez approchée en faisant subir aux organes tournants une transformation bien connue qui consiste à les développer sur un plan. Une roue dentée devient alors une crémaillère, et un mouvement de rotation se trouve changé en une translation. La partie essentielle de la machine se trouve ainsi représentée par la [[F67|figure 67]] dans laquelle les crémaillères C<sub>0</sub>, C<sub>1</sub>, C<sub>2</sub>, C<sub>3</sub>, C<sub>4</sub>, correspondent aux anneaux. (Si l’on s’arrête aux différences 4, la crémaillère C n’a pas besoin de dents : on s’est borné, sur la figure, à représenter des divisions égales). Les tiges T<sub>01</sub>, T<sub>12</sub>, T<sub>23</sub>, T<sub>34</sub> correspondent aux chiffreurs (visés [[r75|p. 75]]) ; comme ceux-ci sont calés sur un même axe vertical, ces tiges se déplacent toutes ensemble de gauche à droite, puis de droite à gauche.</p>
+<figure id="fig-67"><img src="../media/fig67.png" alt="Schéma développé de la machine Scheutz. Cinq crémaillères horizontales superposées, C indice 0 à C indice 4, chiffrées à partir de 0 ; entre elles, quatre tiges T01, T12, T23 et T34 reliées à droite par un même montant, chacune munie d’un additionneur coudé. La verticale pointillée R R1 coupe les crémaillères aux valeurs 4, 7, 6, 3 et 2. Au-dessus de C0, taillée en gradins, la tige à types L et la lame de plomb P."/><figcaption>Fig. 67.</figcaption></figure>
+<p><b>3.</b> Le mécanisme de report des différences, que nous appellerons <em>additionneur</em>, peut être figuré dans ce système d’anamorphose, par la pièce <em>abcdef</em>, laquelle est articulée en <em>c</em> sur la tige ([[F68|<em>fig.</em> 68]]).</p>
+<p>Lorsqu’il subit une pression dans le sens <em>gh</em>, le bras articulé et pendant librement <em>ef</em> cède. Au contraire, un effort <em>hg</em> fait tourner autour de <em>c</em> tout [[p185]] le système. En même temps, la pièce <em>bk</em>, articulée en <em>b</em>, se relève à la façon d’une servante de charrette et vient caler l’additionneur qui reste relevé ([[F69|<em>fig.</em> 69]]) même lorsque cesse la pression sur <em>ef</em>, et peut engrener dans la crémaillère au-dessus. Lorsque <em>bk</em> passe devant la verticale RR<sub>1</sub> ([[F67|<em>fig.</em> 67]]), elle rencontre un doigt en saillie qui la renverse et fait retomber l’additionneur, lequel reprend la position de la [[F68|figure 68]].</p>
+<figure id="fig-68"><img src="../media/fig68.png" alt="Additionneur au repos : le levier a b c repose presque à plat sur la tige, la pièce k b couchée ; sous la tige, le bras coudé c d e descend vers la gauche et le bras e f pend verticalement entre les repères g, à gauche, et h, à droite."/><figcaption>Fig. 68.</figcaption></figure>
+<p><b>4.</b> Ceci posé, revenons à la [[F67|figure 67]]. Inscrivons les différences paires [[D4:0]], [[D2:1]] et la fonction [[u2]] en faisant glisser les crémaillères C<sub>4</sub>, C<sub>2</sub>, C<sub>0</sub> d’un nombre correspondant de dents vers la gauche, à partir de la verticale RR<sub>1</sub>, et les différences impaires [[D4:0]], [[D1:1]] en faisant glisser les crémaillères C<sub>3</sub>, C<sub>1</sub>, vers la droite (sur la [[F67|figure 67]], on a supposé</p>
+<p class="formule">[[D4:0]] = 2, [[D3:0]] = 3, [[D2:1]] = 6, [[D1:1]] = 7, [[u2]] = 4) ;</p>
+<p class="suite">puis faisons mouvoir l’ensemble des tiges de gauche à droite.</p>
+<figure id="fig-69"><img src="../media/fig69.png" alt="Additionneur armé : le levier b c est relevé et calé par la pièce b k, dressée verticalement sur la tige ; le bras c d e est remonté et le bras e f, incliné vers la gauche, s’écarte de la position verticale e f prime indiquée en pointillé, entre les repères g et h."/><figcaption>Fig. 69.</figcaption></figure>
+<p>[[p186]] L’additionneur de la tige T<sub>34</sub>, s’armant au contact de la saillie de l’extrémité de la crémaillère C<sub>4</sub>, c’est-à-dire à [[D4:0]] rangs vers la gauche, pour se désarmer vis-à-vis de RR<sub>1</sub>, restera relevé sur un trajet [[D4:0]] et fera avancer d’autant vers la droite la crémaillère C<sub>3</sub> qui marquera dès lors</p>
+<p class="formule">[[D3:0]] + [[D4:0]] = [[D3:1]].</p>
+<p>De même l’additionneur 12, armé par la crémaillère C<sub>2</sub>, sur un trajet [[D2:2]] fera avancer de [[D2:1]] la crémaillère C<sub>1</sub> qui marquera ainsi</p>
+<p class="formule">[[D1:1]] + [[D2:1]] = [[D3:1]].</p>
+<p>Alors survient un mouvement de droite à gauche dans lequel, d’une manière absolument semblable,</p>
+<p class="formule">[[D2:1]] accru de [[D3:1]] devient [[D2:2]]</p>
+<p class="suite">et</p>
+<p class="formule">[[u2]] accru de Δ<em>u</em><sup>2</sup> devient [[u3]],</p>
+<p class="suite">et le groupe (1) est bien transformé dans le groupe (2).</p>
+<p>On voit que, sous le rapport de la fonction ci-dessus, la machine Scheutz rentre dans la catégorie de celles à course variable ([[r59|p. 59]]).</p>
+[[FICHE:critique-scheutz]]
+<p><b>5.</b> Il reste à stéréotyper la valeur de [[u3]]. A cet effet, la crémaillère C<sub>0</sub> est accolée à une pièce rigide taillée en gradins de hauteurs proportionnelles aux nombres naturels 0, 1, 2, 3, 4, … et contre laquelle vient buter une tige portant latéralement en relief des types représentant les chiffres ci-dessus, dont chacun occupe un espace égal à la hauteur d’un gradin. Une lame de plomb P placée convenablement verra donc devant elle le chiffre qui représente la valeur de [[u3]], et, pressée, elle en prendra l’empreinte.</p>
+<p><b>6.</b> En répétant quinze fois le mécanisme ci-dessus et en ajoutant un dispositif de report des retenues, on pourra réduire à 10 le nombre des dents de chaque crémaillère et opérer sur des nombres de 15 chiffres. Ce mécanisme de retenues ne diffère pas essentiellement de ceux des autres machines arithmétiques décrites dans le présent ouvrage. Les tiges (en réalité roues) des types sont toutes juxtaposées, de sorte que leurs chiffres, s’alignant à la suite l’un de l’autre, impriment le nombre cherché sur la lame de plomb.</p>
+<p><b>7.</b> Lorsqu’on opère sur une fonction entière du 4<sup>e</sup> degré au plus, la différence 4<sup>e</sup> est rigoureusement constante et il n’y a jamais lieu de toucher à la crémaillère (anneau) C<sub>4</sub>. Tous les nombres formés sont exacts jusqu’au 15<sup>e</sup> chiffre.</p>
+<p>[[p187]] Mais généralement la fonction est plus compliquée et la différence 4<sup>e</sup> varie lentement. Il en résulte, sur les différences 3<sup>e</sup>, 2<sup>e</sup>, 1<sup>re</sup> et sur la fonction elle-même, des erreurs qui croissent progressivement en s’accumulant et qui faussent le nombre obtenu, à partir de la droite. Aussi ne stéréotype-t-on que les 7 chiffres de gauche ; on fait fonctionner la machine tant que l’erreur n’a pas atteint le 8<sup>e</sup> chiffre, et l’on obtient ainsi une série de valeurs dont tous les chiffres conservés sont exacts ; le nombre peut en être déterminé à l’avance. On forme ensuite un nouveau groupe de valeurs de départ exactes, puis l’on recommence comme précédemment.</p>
+[[FICHE:derive]]

@@ -52,3 +52,19 @@ aside.fiche .formule { text-align:center; }
 .index-editorial li {margin:.3em 0; break-inside:avoid;}
 .index-editorial a {text-decoration:underline;}
 .index-editorial ol, .index-editorial ul {padding-left:1.2em;}
+
+/* v0.12 : répertoire, index, table de 1928 */
+.biblio { text-indent:-1.6em; margin:.45em 0 .45em 1.6em; }
+.renvois { display:block; text-indent:0; font-size:.82em; }
+.rappel { text-indent:0; margin:.8em 0; }
+a.bib { text-decoration:none; }
+.index-noms h2 { font-variant:normal; margin:1.1em 0 .4em; text-align:left; }
+.nom { text-indent:-1em; margin:.2em 0 .2em 1em; }
+.alphabet { text-indent:0; text-align:center; line-height:2; margin:1em 0; }
+.alphabet a { padding:0 .3em; }
+.tdm0, .tdm1 { text-indent:-1em; margin:.3em 0 .3em 1em; }
+.tdm1 { margin-left:2.4em; }
+.fin { text-align:center; text-indent:0; margin:2em 0; }
+.notes h3 { text-align:left; }
+aside.fiche ul { margin:.5em 0; padding-left:1.2em; }
+#fig-68 img { width:80%; } #fig-69 img { width:65%; }

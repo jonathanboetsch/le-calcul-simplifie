@@ -1,0 +1,515 @@
+@195
+Abdank-Abakanowicz|98.
+Alkalçady|8.
+Allix|106.
+Ampère|6.
+Amsler|95, 96.
+Annich|3.
+Anthony|153 (4).
+Apianus|8.
+Appell|158 (1).
+Appoulot|156.
+Archimède|187.
+Arnault-Paisseau|156.
+Arnoux|87 (1).
+Artur|151 (3).
+Arzberger|40.
+Aubry|136.
+Aumund|37.
+Azevedo (d’)|40.
+Babbage|74, 78, 79.
+Bagge|40.
+Bahmann|41.
+Baines|153.
+Baldwin|58.
+Barbour|67.
+Bardach|9.
+Barrème|15.
+Barrett|65, 66.
+Barrillon|94.
+Bassantin|105 (4).
+Baum|37.
+Batailler|136.
+Beaurepaire (de)|110 [109 (2)].
+Beauvais|156.
+Bec|7.
+Beghin (A.)|148 (1), 151.
+Beghin (M.)|134, 136.
+Béligne|3 (1).
+Bellavitis|88.
+Bellencontre|105 (3), 106.
+Benoit|47 (3), 151 (3).
+Bérard|167.
+Bertrand|136, 182, 187 (1).
+Beyerlen|157.
+Bidder|3.
+Bieringer|40.
+Biler|155 (8).
+Billeter|155.
+Binet|3 (1), 4 (2), 4 (4).
+Bion|148 (2).
+Blanc|152.
+Blum|120 (1).
+Bobynin|4 (1).
+Boistissandeau (Hillerin de)|36.
+Boissaye du Boccage|141 (1).
+Bollée|25, 27, 67, 69.
+Borgnis|94 (1).
+Bosramier|153 (4).
+Bouché|144 [143 (2)].
+@196
+Boucher|144.
+Boucherot|97.
+Boulad (Farid)|88, 110 [109 (2)], 112, 130, 136.
+Bouniakowsky|36.
+Bouquet|34 (1).
+Bour|152 (1).
+Bournissien|152 [151 (3)].
+Boys|98, 117.
+Brauer|88.
+Briet|23.
+Briggs|188.
+Brodetsky|110 [109 (2)].
+Bryan|77.
+Buache|106 [105 (3)].
+Burdon|157.
+Burg|149 (4).
+Burkhardt|47 (3).
+Burroughs|39, 41, 44, 63, 66.
+Buttner|57.
+Buxton|3.
+Cabrol|13 (1), 21.
+Cajori|147.
+Callet|189.
+Camus|149, 154.
+Carissan|82.
+Carpentier|83 (1).
+Cauchy|3 (1).
+Cayley|16 (1).
+Caze|23.
+Cerebriakof|4.
+Chambon|16, 17.
+Charcot|3 (1).
+Charpentier|156.
+Chasles|128, [127 (1)].
+Chateau|57.
+Chessé|153 (4).
+Clairaut|94 (1), 156.
+Clapeyron|90.
+Clark|112, 134 (3).
+Claudel|151 (3),
+Clouth|166.
+Colburn|3.
+Collardeau|148 (1), 151 (3).
+Collignon|89 (1).
+Coradi|98.
+Coriolis|98.
+Corona|65, 91.
+Cousinery|84.
+Crelle|7.
+Cremona|84, 91.
+Crevat|153 (4).
+Cuhel|40 (8).
+Culmann|85, 89, 90.
+Dalton|65.
+Dap|152 [151 (3)].
+Darboux|3 (1).
+Dase|3.
+Davaine|106, 107 (1).
+Deguillaume|154 (2).
+Delaunay|77.
+Demanet|168.
+Denis|154 (2).
+Deny|87 (1)
+Deprez|96, 168.
+Derivry|155.
+Descartes|104.
+Diakoff|24.
+Diamandi|4.
+Didelin|16.
+Diderot|34 (1).
+Didot|189.
+Dietzschold|60.
+Dinner|3.
+Donkin|77.
+Dreyssé|151 (3).
+Dubois|9.
+Ducarla|106 [105 (3)].
+Dumesnil|190 (3).
+Dupain-Triel|106 [105 (3)].
+Duschanek|52, 57 (2).
+Edmondson|52.
+Eggis|10 (1).
+Egli|72.
+@197
+Eichhorn|136.
+Ellis|65.
+Elliopp-Fischer|49.
+Eneström|6 (1).
+Engelmann|46 (2).
+Esersky (von)|25.
+Esnouf|110 [109 (2)].
+Esser|57.
+Euler|6.
+Everett|155.
+Exner|167.
+Farr|77 (1).
+Favaro|89, 105, 143, 151 (3).
+Felt|41, 44, 67.
+Fischer|42.
+Fossa-Mancini|38.
+Fournier|52.
+Francœur|47 (3), 149 (2).
+Fuller (Georges)|145.
+Fuller (John)|156.
+Fuller (Tom)|3.
+Fürle|134 (6), 152.
+Gallice|153 (4).
+Ganguillet|107 (3).
+Gardiner|189, 190 (2).
+Gattey|154, 156.
+Gauss|6, 88.
+Gautier|171 (1).
+Gellibrand|188.
+Genaille|10, 12, 13, 26, 27.
+Gérardin|81, 82.
+Gercevanoff|109, 110 [109 (2)], 112, 134.
+Gersten|36.
+Gevin|148 (2).
+Glaisher|16 (1).
+Glover|156 (3).
+Goedseels|112, 134.
+Goldmann|44 (1).
+Gorrieri|136.
+Goulier|153 (4).
+Goursat|125 (1).
+Grandemange|4.
+Grant|60.
+Grant (G. B.)|60 (3), 78, 167.
+Gravet-Lenoir|149.
+Grillet|8.
+Gronwall|130 (6).
+Gruson|9.
+Guarducci|168.
+Guidoux|190 (3).
+Gunter|104, 141.
+Gutteriezdel Arroyo|110 [109 (2)].
+Guy|151 (3).
+Hachette|149.
+Hadéry|151 (3).
+Hahn|46.
+Halden|156.
+Halley|106 [105 (3)].
+Hansson|139.
+Hart|94, 156.
+Haynes|147 (3).
+Hebetanz|40.
+Heinitz|41.
+Hélie|8.
+Hell-Shaw|97.
+Helmert|107 (1).
+Henderson|137.
+Henri|10 (1).
+Henrici|97.
+Henrion|141 (1).
+Henz|110 [109 (2)].
+Herrgott|151 (2).
+Herrmann|107 (1).
+Hezlet|110 [109 (2)].
+Hirn|47 (3).
+Hollerith|66.
+Honeysett|153 (4).
+Hopkins|72.
+Hoppikofer|95, 96.
+Hoyau|47 (3), 157.
+Humboldt|101 [105 (3)].
+Hutton|143 (2).
+@198
+Inaudi|4.
+Jacob|98, 135.
+Jacoby|3 (1).
+Jayet|51.
+Jean-François|105 (4).
+Jenkin (Fleeming)|90 (3).
+Jofe|12 (1).
+Jomard|149.
+Jones|149.
+Jonesco|110 [109 (2)].
+Jordans|9.
+Jully|151 (3).
+Kapteyn|107 (1).
+Kelvin|(<em>Voir</em> <span class="pc">Thomson</span>).
+Kempe|94, 168.
+Képler|188.
+Klipstein|70 (2).
+Kloth|155.
+Knott|21 (3).
+Konorsky|110 [109 (2).
+Kraïtchik|82, 136.
+Krauss|109 (2).
+Kriloff|102.
+Kuhrt|59.
+Kummer|24.
+Kutter|107 (3).
+Küttner|57.
+Labosne|151 (3).
+Laemann|110 [109 (2)].
+Lafay|136.
+Lagrous|23.
+Lalande|189.
+Lalanne|51 (1), 106, 107, 115, 116, 143 (2), 150 (1), 151 (3), 154, 167.
+Lallemand|108, 113, 120, 121, 122, 123, 125 [123 (1), 151.
+Lambert|149.
+Lamé|90.
+Lanchester|153.
+Langensheld|136.
+Lapeyre|9.
+Laplace|149 (5).
+Laska|110 [109 (2)].
+Laurent (H.)|4 (3).
+Leadbetter|149.
+Le Bas|148 (2).
+Leblond|156.
+Lebrun|153 (4).
+Leclair|151 (3).
+Le Coq|3
+Legendre|189.
+Leibniz|45, 46.
+Leiner|37.
+Lemoine|152 [151 (3)].
+Lenoir|149.
+Leonelli|88.
+Lépine|36.
+Leupold|9, 21 (1), 59.
+Leven|153 (4).
+Lévy (Maurice)|91, 109 (1).
+Lévi (Montefiore)|149 (4) 151 (3).
+Leybourne|141 (1).
+Lill|96.
+Lingré (M<sup>me</sup> de)|3.
+Lipka|110 [109 (2)].
+Locke|68
+Lovelace (Lady Ada)|79 (1).
+Lucas (Edouard)|9 (10), 10, 12 (1), 13 (1).
+Lucas (Felix)|168.
+Luckey|105 (1), 109 (2).
+Mahon (Lord)|46, 59.
+Makay|149.
+Malassis|VI, 41 (2), 47 (3), 68 (1), 71, 144 [143 (2)], 148 (1), 156 (14).
+Mangiamelle|3.
+Mannheim|150, 155.
+Mansion|190 (2).
+Marburg (Ed.)|194.
+Marchant|63.
+Marey|106 [105 (3)].
+Margetts|105 (1).
+@199
+Margoulis|113, 138.
+Massau|85, 92, 107, 118, 130, 167.
+Maurel|50.
+Maxwell|90.
+Mayer|40.
+Mayor|91.
+Méan (de)|9.
+Mehmke|59, 88, 134 (6), 138, 139.
+Menabrea|2, 79.
+Mercédès|64.
+Méry|90.
+Meslin|168.
+Mestre|98.
+Meyer|156.
+Michon|90.
+Milburne|143.
+Millot|136.
+Möbius|107 (3).
+Mohr|91.
+Moinot|154 (4).
+Molinet (de)|21 (1)
+Mondeux|4, 5 (1).
+Monroe|53.
+Montrichard (de)|153 (4).
+Montucla|36 (3).
+Moon|72.
+Moreland (Sir S)|36.
+Morin|15, 4 (2).
+Morin (de)|94 (6).
+Mougnié|153 (4).
+Mountain|149.
+Mouzin|151 (3).
+Müller|46, 74.
+Namur|190 (2).
+Néper|7, 140, 187.
+Newton|153.
+Noury|9.
+Nuisement|9 (9).
+Nystrom|156.
+Obenheim (d’)|105 (3), 106.
+Odhner|55.
+Ogura|110 [109 (2)].
+Oldenburg|153 (1).
+Olivier|9 (9).
+Ollero|136
+Orlin (J. von)|37.
+Oughtred|143, 147.
+Partridge|147, 148.
+Pascal (Blaise)|34, 35.
+Pascal (Ernest)|100.
+Patterson|66.
+Paulin|153 (4).
+Payen|36 (1).
+Peaucellier|94.
+Peddle|110 [109 (2)].
+Péraux|151.
+Pereire|37.
+Perrault|23 (2).
+Perret|136.
+Perrodil (Gros de)|151 (3).
+Pesci|110 [109 (2)], 136.
+Petersen|96.
+Pététin|40.
+Petit|9, 10 (1).
+Petrof|3.
+Piobert|106 [105 (3).
+Poetius|9.
+Poleni|36, 54.
+Poncelet|89.
+Poppe|26.
+Potin|135, 136.
+Pott|38 (2).
+Pouchet|104, 105, 115.
+Pouech|156, 190.
+Poussin|136.
+Powers|66.
+Prahl|9.
+Prévot|123.
+Proell|136, 155.
+Prolongeau|4.
+Prony|189.
+Pruvost-le-Guay|9.
+@200
+Prytz|97.
+Ptolemée|105 (1).
+Pughiesi|3.
+Puller|156.
+Quinemant|9.
+Radau|46 (1).
+Rankine|90.
+Rateau|117, 129 (1) 136.
+Regiomontanus|104.
+Remington|42.
+Renaud-Tachet|156.
+René (Fr.)|151 (3).
+Reyher|9.
+Ricci|110 [109 (2)].
+Richard|96.
+Rieger|154.
+Roget|152.
+Ronca|136.
+Roth|10, 36, 54.
+Rouché|91.
+Roudaire-Miégeville|94.
+Rous|25.
+Roussain|9.
+Rowning|94.
+Rozé|152 [151 (3)].
+Runge|42, 46 (1), 93, 110 [109 (2)].
+Saint-Guilhem|90.
+Samas|66.
+Sanguet|153 (4)
+Sanmartin|4.
+Sauveur|148, 154.
+Saviotti|93.
+Scatizzi|93.
+Scheffelt|141 (1).
+Scherer|155.
+Scheutz|74, 182.
+Schilling|109 (2), 115 (1).
+Schilt|40.
+Schott|8.
+Schwerdt|110 [109 (2)].
+Schweth|152.
+Scripture|3 (1).
+Sebert|27 (1), 47 (3), 69 (1).
+Seco de la Garza|110 [109 (2)] 136.
+Sedlaczek|151 (3).
+Seefehlner|136.
+Segner|90.
+Séguin|73.
+Sella|149 (4), 151 (3).
+Selling|61.
+Sewarp|110 [109 (2)].
+Sharp|97, 189 (1).
+Skutsch|167 (6).
+Slonimsky|12 (1).
+Smith|42.
+Smith|37 (2).
+Sonne|156.
+Soreau|113, 134, 136
+Staffel|47.
+Stamm|168.
+Stanley|153 (4).
+Steevenz|136.
+Steiger|57 (2), 72.
+Steinhauser|156.
+Stern|47.
+Stettner|40.
+Stieffel|187.
+Stokes|16 (1).
+Strassnicki (Schulz von)|149 (4).
+Sundstrand|65.
+Tanaka|40.
+Tannery|130 (1).
+Tarrant|41, 44.
+Tate|47 (3).
+Tavernier-Gravet|149, 151 (2), 153 (4).
+Taylor|90.
+Tchebichef|38, 51, 170.
+Tchérépachinsky|151 (2).
+Terquem|105.
+Thacker|155.
+@201
+Théry|126.
+Thoman (Fedor)|190.
+Thomas|47.
+Thomson (J.)|96.
+Thomson (W. — Lord Kelvin)|16 (1), 97, 168.
+Torrès Quevedo|79, 80, 81, 153 (1), 158, 159, 160, 162, 163, 164, 166.
+Toulon|153 (4).
+Trinks|58.
+Troncet|24, 25.
+Ulkowski|110 [109 (2)].
+Vaes|110 [109 (2)] 136, 154.
+Van den Berg|86.
+Varignon|89.
+Vega|188 (5).
+Veltmann|167.
+Verea|69.
+Veyrac|154 (1).
+Vezes|VI.
+Vialay|90 (4).
+Viaris|157.
+Victor|65.
+Vincent|152 [151 (3)].
+Vinckler|4.
+Vissière|21 (2).
+Vlacq|188.
+Vogler|207 (1).
+Wadsworth|62.
+Wahl|42.
+Wales|65.
+Wallis|6.
+Webb|24, 36.
+Weber|157.
+Wehage|168.
+Weiss (Fr.)|60.
+Weiss (P.)|145.
+Werkmeister|110 [104 (2)].
+Wetli|96.
+Wiberg|77.
+Wingate|147, 189.
+Wolff|136.
+Wolfram|189 (1).
+Wright|168.
+Würth-Micha|154 (3).
+Yule|97.
+Zmurko|98.

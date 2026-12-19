@@ -1,0 +1,50 @@
+H2|Principaux ouvrages de l’auteur se rapportant au sujet traité dans le présent volume.
+1|<em>Procédé nouveau de calcul graphique</em> (<em>A. P. C.</em>, novembre 1884, p. 73).
+2|<em>Nomographie. Les calculs usuels effectués au moyen des abaques. Essai d’une théorie générale</em> (G.-V., 1891).
+3|<em>Traité de nomographie</em> (G.-V., 1899 ; 2<sup>e</sup> éd. 1921).
+4|<em>Exposé synthétique des principes fondamentaux de la nomographie</em> (<em>J. E. P.</em>, 2<sup>e</sup> série, t. VIII, 1903, p. 97).
+5|<em>Calcul graphique et nomographie</em> (Doin, 1907 ; 3<sup>e</sup> éd. 1924).
+6|<em>Calculs numériques</em> (tome I, vol. 4, fasc. 3 de l’<em>Encycl. des Sc. math.</em> ; adaptation de l’article de R. Mehmke paru dans l’édition allemande de la même encyclopédie ; Teubner et G.-V., 1909).
+7|<em>Cours de géométrie pure et appliquée de l’École polytechnique</em> (2 vol. ; G.-V., 1917-1918).
+8|<em>Principes usuels de nomographie, avec application à divers problèmes concernant l’aviation et l’artillerie</em> (G.-V., 1920).
+9|<em>Vue d’ensemble sur les machines à calculer</em> (G.-V., 1922).
+10|<em>Esquisse d’ensemble de la nomographie</em> (fasc. IV du <em>Mémorial des Sc. math.</em> ; G.-V., 1925).
+H2|Ouvrages de divers auteurs cités dans le texte.
+H3|Calcul mécanique.
+P|(On rappelle que la première édition du présent ouvrage a constitué [[p192]] le premier essai d’une étude d’ensemble des machines à calculer rationnellement classées.)
+11|C. <span class="pc">Dietschold</span>. — <em xml:lang="de" lang="de">Die Rechenmaschine</em> (Leipzig, 1886).
+12|<span class="pc">Ch. Babbage</span>. — <em xml:lang="en" lang="en">Calculating Engines</em> (Londres, Spa, 1889). Recueil des notes manuscrites laissées par Babbage, publiées par son fils. Cet ouvrage existe à la Bibliothèque du Conservatoire des Arts et Métiers.
+13|W. <span class="pc">von Dyck</span>. — <em xml:lang="de" lang="de">Katalog mathematischer und mathematisch-physikalischer Modelle, Apparate und Instrumente</em> (Munich, 1892 et 1893).
+14|W. <span class="pc">von Bohl</span>. — <em>Appareils et machines pour le calcul mécanique</em> (en russe) (Moscou, 1906).
+15|L. <span class="pc">Jacob</span>. — <em>Le calcul mécanique</em> (Doin, 1911).
+16|L.-R. <span class="pc">Dicksee</span>. — <em xml:lang="en" lang="en">Office machinery</em> (Londres, Gee and C°, 1917).
+17|J. A. V. <span class="pc">Turck</span>. — <em xml:lang="en" lang="en">Origin of modern calculating machines</em> (Chicago, West. Soc. of Eng., 1921).
+18|<span class="pc">Martin</span>. — <em xml:lang="de" lang="de">Die Rechenmaschinen und ihre Entwicklungs geschichte</em> (Pappenheim, J. Meyer, 1925).
+H3|Calcul graphique.
+19|B. E. <span class="pc">Cousinery</span>. — <em>Le calcul par le trait</em> (Paris, Carillan-Gaury et Dalmont, 1839).
+20|K. <span class="pc">Culmann</span>. — <em xml:lang="de" lang="de">Die graphische Statik</em> (Zurich, Meyer et Zeller, 1866). Cet ouvrage a été traduit pour la première fois en français sur la deuxième édition allemande, par Glasser, Jacquier et Valat (Paris, Dunod, 1880).
+21|L. <span class="pc">Cremona</span>. — <em xml:lang="it" lang="it">Le figure reciproche nella statica grafica</em> (Milan, 1872). Traduit en français par Bossut (G.-V., 1885).
+22|— <em xml:lang="it" lang="it">Elementi di calcolo grafico</em> (Turin, Paravia, 1874).
+23|M. <span class="pc">Lévy</span>. — <em>La statique graphique et ses applications aux constructions</em> (Paris, G.-V., 1874). Une deuxième édition, en quatre volumes au lieu d’un, a paru de 1886 à 1888.
+24|J. <span class="pc">Massau</span>. — <em>Mémoire sur l’intégration graphique et ses applications.</em> Réuni en un seul tirage à part après avoir paru par fragments, de 1878 à 1890, dans les <em>Ann. des ing. sortis des écoles spéc. de Gand.</em>
+25|A. <span class="pc">Favaro</span>. — <em>Calcul graphique.</em> Tome II des <em>Leçons de statique graphique</em>, trad. avec appendices et notes par P. Terrier (Paris, G.-V., 1885).
+26|E. <span class="pc">Rouché</span>. — <em>Cours de statique graphique professé au Conservatoire des Arts et Métiers.</em> Volume faisant partie de l’<em>Encyclopédie des travaux publics</em> (Paris, G.-V., 1889).
+27|[[p193]] C. <span class="pc">Runge</span>. — <em xml:lang="en" lang="en">Graphical methods</em> (New-York, Columbia University Press, 1912).
+H3|Calcul graphomécanique.
+P|(Rappel du n° [[b15]] ci-dessus.)
+28|B <span class="pc">Abdank-Abakanowicz</span>. — <em>Les intégraphes</em> (G.-V., 1886).
+29|H. <span class="pc">de Morin</span>. — <em>Les appareils d’intégration</em> (G.-V., 1893).
+30|E. <span class="pc">Pascal</span>. — <em xml:lang="it" lang="it">I miei integrafi per equazioni differenziali</em> (Naples 1914).
+H3|Calcul nomographique.
+P|(Rappel des énumérations données p. [[r109|109]] [[m109-2|(2)]] et [[r136|136]], ainsi que des numéros [[b24]] et [[b27]] ci-dessus.)
+31|L. <span class="pc">Pouchet</span>. — <em>Arithmétique linéaire.</em> Appendice à l’ouvrage <em>Métrologie terrestre</em> (Rouen, 1797).
+32|L. <span class="pc">Lalanne</span>. — <em>Mémoire sur les tables graphiques et la géométrie anamorphique</em> (<em>A. P. C.</em>, 1<sup>er</sup> sem. 1846).
+33|<span class="pc">Ch. Lallemand</span>. — <em>Les abaques hexagonaux.</em> Autographie ; 1885.
+34|E. <span class="pc">Goedseels</span>. — <em>Les procédés pour simplifier le calcul…</em> (Bruxelles, Lagaert, 1898).
+35|R. <span class="pc">Soreau</span>. — <em>Contribution à la théorie et aux applications de la nomographie</em> (<em>Soc. des ing. civils</em>, 1901).
+36|» <em>Nomographie. Théorie des abaques</em> (Paris, Chiron, 1921).
+37|N. <span class="pc">Gercevanoff</span>. — <em>Les principes du calcul nomographique et leur application à l’intégration graphique</em> (en russe) (Saint-Pétersbourg, 1906).
+38|J. <span class="pc">Clark</span>. — <em>Théorie générale des abaques d’alignement</em> (<em>Rev. de Méc.</em>, 1907).
+H3|Calcul nomomécanique.
+P|(Rappel du n° [[b15]] ci-dessus.)
+39|L. <span class="pc">Torres Quevedo</span>. — <em>Machines à calculer</em> (<em>Mémoires présentés par divers savants à l’Académie des sciences</em>, t. XXXII, n° 9, 1901).

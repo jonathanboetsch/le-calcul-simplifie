@@ -1,0 +1,21 @@
+H2|Par usage pratique
+p74|Dresser et imprimer des tables sans faute de copie
+annexe-scheutz.xhtml#note-scheutz|Stéréotyper les résultats d’une machine (note annexe II)
+p95|Mesurer une surface sur un plan
+p81|Décomposer des nombres et étudier leurs facteurs
+p148|Calculer avec une règle de poche
+p153|Règles spécialisées : topographie, hydraulique, finances
+p163|Trouver les racines d’une équation
+p41|Tenir des comptes avec une machine à touches
+H2|Par principe mathématique
+annexe-logarithmes.xhtml#fiche-progressions|Transformer les produits en sommes
+annexe-scheutz.xhtml#fiche-scheutz-calcul|Reconstituer une fonction par ses différences
+annexe-scheutz.xhtml#fiche-derive|Propagation des erreurs d’arrondi
+p120|Remplacer des courbes par des droites
+p125|Lire une relation par alignement de trois points
+p91|Remplacer l’intégration par un tracé
+H2|Histoire et organisation du calcul
+p3|Calculateurs prodiges
+annexe-logarithmes.xhtml#histoire-logarithmes|De Néper aux tables modernes
+annexe-logarithmes.xhtml#fiche-prony|La division du travail chez Prony
+p78|Babbage et la machine universelle
