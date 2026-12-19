@@ -10,7 +10,7 @@
     <dc:publisher>Gauthier-Villars et Cie</dc:publisher>
     <dc:rights>Texte de Maurice d’Ocagne ; numérisation Bibliothèque nationale de France, Gallica.</dc:rights>
     <meta name="cover" content="cover_jpg"/>
-    <meta property="dcterms:modified">2026-12-19T20:48:53Z</meta>
+    <meta property="dcterms:modified">2026-12-19T20:49:17Z</meta>
   <dc:title id="subtitle">Esquisse générale</dc:title><opf:meta property="title-type" refines="#subtitle">subtitle</opf:meta><opf:meta property="title-type" refines="#epub-title-1">main</opf:meta><dc:source>Source gallica.bnf.fr / Bibliothèque nationale de France ; fac-similé PDF fourni, Gauthier-Villars et Cie, Paris, 1928.</dc:source><opf:meta property="schema:accessMode">textual</opf:meta><opf:meta property="schema:accessMode">visual</opf:meta><opf:meta property="schema:accessModeSufficient">textual,visual</opf:meta><opf:meta property="schema:accessibilityFeature">alternativeText</opf:meta><opf:meta property="schema:accessibilityFeature">tableOfContents</opf:meta><opf:meta property="schema:accessibilityFeature">structuralNavigation</opf:meta><opf:meta property="schema:accessibilityFeature">pageNavigation</opf:meta><opf:meta property="schema:accessibilitySummary">Texte redistribuable, figures décrites, tables HTML, navigation structurée et notes avec renvois. Les figures schématiques comportent des détails visuels non entièrement transcrits.</opf:meta><opf:meta property="schema:accessibilityHazard">none</opf:meta><opf:meta property="schema:version">0.12.0</opf:meta></metadata>
   <manifest>
     <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
